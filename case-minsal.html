@@ -1177,6 +1177,46 @@ footer a{color:var(--bg)}
 .stg-tag{display:inline-block;margin-bottom:14px;font:500 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;border:1.5px solid var(--ink);border-radius:99px;padding:4px 12px;background:#fff}
 .stg-tag.s1{background:#EEF0D2}.stg-tag.s2{background:#FBE4DF}.stg-tag.s12{background:linear-gradient(90deg,#EEF0D2 50%,#FBE4DF 50%)}
 @media (max-width:820px){.stages{grid-template-columns:1fr}}
+
+/* ===== phase strip: the Approach columns, compact (home + artefacts) ===== */
+.pstrip{--ai:#4B62D8;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-right:1px dashed #CBC3B2}
+.pstrip .ps{display:flex;flex-direction:column;gap:8px;padding:14px 14px 22px;border-left:1px dashed #CBC3B2;text-decoration:none;color:var(--ink);min-width:0;transition:background .35s}
+.pstrip .ps-nm{display:flex;align-items:center;gap:8px;font:700 clamp(15px,1.45vw,20px)/1.1 var(--display);letter-spacing:-.02em}
+.pstrip .ps-nm svg{width:22px;height:22px;flex:none;transition:transform .4s}
+.pstrip .ps-ds{font:400 clamp(11.5px,1vw,13px)/1.45 var(--mono);color:#4A4640}
+.pstrip a.ps:hover{background:color-mix(in srgb,var(--c) 34%,transparent)}
+.pstrip a.ps:hover .ps-nm svg{transform:rotate(-12deg) scale(1.15)}
+.pstrip a.ps:hover .ps-nm>span{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.ai-band{margin-top:10px;display:flex;align-items:center;gap:10px;padding:9px 14px;border-radius:99px;background:repeating-linear-gradient(90deg,#DCE1F8 0 14px,#D5DBF8 14px 28px);color:#2A3893;font:500 13px/1.4 var(--mono);text-decoration:none;transition:box-shadow .3s}
+.ai-band b{background:#4B62D8;color:#fff;border-radius:99px;padding:2px 9px;font-weight:600;flex:none}
+.ai-band .go{margin-left:auto;flex:none;font-weight:600;white-space:nowrap}
+.ai-band:hover{box-shadow:inset 0 0 0 1.5px #4B62D8}
+.tb-grid .pstrip{margin-top:6px}
+@media (max-width:900px){
+  .pstrip{display:flex;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;border-right:0;margin:0 -16px;padding:0 16px}
+  .pstrip::-webkit-scrollbar{display:none}
+  .pstrip .ps{flex:0 0 150px;scroll-snap-align:start}
+  .pstrip .ps:last-child{border-right:1px dashed #CBC3B2}
+  .ai-band{flex-wrap:wrap;border-radius:18px}
+  .ai-band .go{margin-left:0}
+}
+/* ===== article pages: meta line instead of a pill ===== */
+.view .eyebrow.ar-meta{display:block;background:none;border:0;padding:0;border-radius:0;box-shadow:none!important;transform:none!important;animation:none!important;font:500 13px/1.6 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);max-width:none}
+.view .eyebrow.ar-meta::before{display:inline-block;margin-right:10px;vertical-align:1px;animation:none!important}
+.ar-next{margin-top:70px}
+/* ===== about: skill icons ===== */
+.skc .ski{width:42px;height:42px;border-radius:12px;background:var(--c);border:1.5px solid var(--ink);display:grid;place-items:center;margin-bottom:12px}
+.skc .ski svg{width:24px;height:24px;margin:0;fill:none;stroke:var(--ink);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+/* ===== about: certifications dropdown ===== */
+.cert-more summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;margin-top:12px;font:600 14px var(--sans);border:1.5px solid var(--ink);border-radius:99px;padding:8px 16px;background:#fff;transition:background .25s}
+.cert-more summary::-webkit-details-marker{display:none}
+.cert-more summary:hover{background:var(--lime)}
+.cert-more summary .chev{transition:transform .3s}
+.cert-more[open] summary .chev{transform:rotate(180deg)}
+.cert-more .less,.cert-more[open] .more{display:none}
+.cert-more[open] .less{display:inline}
+.cert-more[open] summary{margin:0 0 6px}
+.cert-more .certs li:first-child{border-top:1px solid var(--line)}
 /* ===== mobile QA fixes ===== */
 .w{max-width:100%}
 .tb-facts b{flex:none;min-width:76px}
@@ -1301,7 +1341,6 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
 <section class="hero" aria-labelledby="hero-title">
   <div class="wrap hero-grid">
     <div class="reveal">
-      <p class="eyebrow" data-i18n="hero.eyebrow">Strategic Product Designer · Berlin</p>
       <h1 id="hero-title" data-i18n="hero.title">I shape <em>product strategy</em>, align teams and ship what matters.</h1>
       <p class="lead" data-i18n="hero.lead">I trained as an industrial designer — trails, benches and signage — before I ever designed a screen. So I see products as places people move through, not pages. Today I bring that lens to public health, finance and futures: 5+ years of research, workshops, roadmaps, design systems and rollout. Chilean, based in Berlin, and the maker of tools that help teams speed up their processes through strategic design.</p>
       <div class="hero-cta">
@@ -1379,16 +1418,16 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
       <h2 id="teaser-title" data-i18n="ap.title">Beyond screens: <em>how I work</em>.</h2></div>
       <p data-i18n="ap.intro">Design is the visible part. Most of the value is decided earlier — in what we choose to build, for whom, and how we'll know it worked.</p>
     </div>
-    <div class="teaser t6 t7 reveal">
-      <a href="approach" style="--c:#EF8169"><svg class="tshape" aria-hidden="true"><use href="#sh-organize" fill="#EF8169" stroke="#EF8169"/></svg><span class="n">01</span><b data-i18n="tp.0t">Organize</b><span class="s" data-i18n="tp.0s">Strategy across every stage</span></a>
-      <a href="approach" style="--c:#D5D78F"><svg class="tshape" aria-hidden="true"><use href="#sh-discover" fill="#D5D78F" stroke="#D5D78F"/></svg><span class="n">02</span><b data-i18n="tp.1t">Discover</b><span class="s" data-i18n="tp.1s">Problem and hypotheses</span></a>
-      <a href="approach" style="--c:#D693C4"><svg class="tshape" aria-hidden="true"><use href="#sh-understand" fill="#D693C4" stroke="#D693C4"/></svg><span class="n">03</span><b data-i18n="tp.2t">Understand</b><span class="s" data-i18n="tp.2s">Research and insights</span></a>
-      <a href="approach" style="--c:#A1D1CB"><svg class="tshape" aria-hidden="true"><use href="#sh-define" fill="#A1D1CB" stroke="#A1D1CB"/></svg><span class="n">04</span><b data-i18n="tp.3t">Define</b><span class="s" data-i18n="tp.3s">Strategy, roadmap, metrics</span></a>
-      <a href="approach" style="--c:#D0B9CA"><svg class="tshape" aria-hidden="true"><use href="#sh-ideate" fill="#D0B9CA" stroke="#D0B9CA"/></svg><span class="n">05</span><b data-i18n="tp.4t">Ideate</b><span class="s" data-i18n="tp.4s">Explore, prototype, iterate</span></a>
-      <a href="approach" style="--c:#F1D386"><svg class="tshape" aria-hidden="true"><use href="#sh-landing" fill="#F1D386" stroke="#F1D386"/></svg><span class="n">06</span><b data-i18n="tp.5t">Landing</b><span class="s" data-i18n="tp.5s">Systems, handoff, rollout</span></a>
-      <a href="approach" style="--c:#F4C5BD"><svg class="tshape" aria-hidden="true"><use href="#sh-measure" fill="#F4C5BD" stroke="#F4C5BD"/></svg><span class="n">07</span><b data-i18n="tp.6t">Measure</b><span class="s" data-i18n="tp.6s">Data, feedback, learning</span></a>
+    <div class="pstrip reveal">
+      <a class="ps" href="approach" style="--c:#EF8169"><span class="ps-nm"><svg aria-hidden="true" viewBox="0 0 100 100"><use href="#sh-organize" fill="#EF8169" stroke="#EF8169"/></svg><span data-i18n="tp.0t">Organize</span></span><span class="ps-ds" data-i18n="tp.0s">Business strategy, covering every stage.</span></a>
+      <a class="ps" href="approach" style="--c:#D5D78F"><span class="ps-nm"><svg aria-hidden="true" viewBox="0 0 100 100"><use href="#sh-discover" fill="#D5D78F" stroke="#D5D78F"/></svg><span data-i18n="tp.1t">Discover</span></span><span class="ps-ds" data-i18n="tp.1s">Problem definition and hypothesis.</span></a>
+      <a class="ps" href="approach" style="--c:#D693C4"><span class="ps-nm"><svg aria-hidden="true" viewBox="0 0 100 100"><use href="#sh-understand" fill="#D693C4" stroke="#D693C4"/></svg><span data-i18n="tp.2t">Understand</span></span><span class="ps-ds" data-i18n="tp.2s">Research and insights.</span></a>
+      <a class="ps" href="approach" style="--c:#A1D1CB"><span class="ps-nm"><svg aria-hidden="true" viewBox="0 0 100 100"><use href="#sh-define" fill="#A1D1CB" stroke="#A1D1CB"/></svg><span data-i18n="tp.3t">Define</span></span><span class="ps-ds" data-i18n="tp.3s">Product definition, first iteration.</span></a>
+      <a class="ps" href="approach" style="--c:#D0B9CA"><span class="ps-nm"><svg aria-hidden="true" viewBox="0 0 100 100"><use href="#sh-ideate" fill="#D0B9CA" stroke="#D0B9CA"/></svg><span data-i18n="tp.4t">Ideate</span></span><span class="ps-ds" data-i18n="tp.4s">Explore, prototype, iterate.</span></a>
+      <a class="ps" href="approach" style="--c:#F1D386"><span class="ps-nm"><svg aria-hidden="true" viewBox="0 0 100 100"><use href="#sh-landing" fill="#F1D386" stroke="#F1D386"/></svg><span data-i18n="tp.5t">Landing</span></span><span class="ps-ds" data-i18n="tp.5s">Ground the idea in a scalable product.</span></a>
+      <a class="ps" href="approach" style="--c:#F4C5BD"><span class="ps-nm"><svg aria-hidden="true" viewBox="0 0 100 100"><use href="#sh-measure" fill="#F4C5BD" stroke="#F4C5BD"/></svg><span data-i18n="tp.6t">Measure</span></span><span class="ps-ds" data-i18n="tp.6s">Measure and scale the product.</span></a>
     </div>
-    <p class="ai-note"><a class="ai-link" href="approach"><span class="ai-plus" aria-hidden="true">+</span><span data-i18n="ap.ai3">See how I use AI at every stage</span><span aria-hidden="true">→</span></a></p>
+    <a class="ai-band reveal" href="approach"><b>AI</b><span data-i18n="ap.band">AI layer · different platforms for what each phase and each project needs: they boost the team and its judgement, they don’t replace them</span><span class="go"><span data-i18n="ap.bandgo">See the process</span> →</span></a>
   </div>
 </section>
 <section style="padding-top:0" aria-label="Sync &amp; Solve toolbox">
@@ -2214,7 +2253,15 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
 
     <div class="tb-row reveal">
       <h3 class="h3s" data-i18n="tb.h1">Find the right tool for your stage</h3>
-      <div class="phases7"><span class="ph" style="--c:#EE806A"><b><span data-i18n="tb.ph0">Organize</span></b><small data-i18n="tb.pd0">Business strategy across every stage</small></span><span class="ph" style="--c:#D3D98B"><b><span data-i18n="tb.ph1">Discover</span></b><small data-i18n="tb.pd1">Problem definition and hypotheses</small></span><span class="ph" style="--c:#D58FC4"><b><span data-i18n="tb.ph2">Understand</span></b><small data-i18n="tb.pd2">Research and problem understanding</small></span><span class="ph" style="--c:#9FD3C7"><b><span data-i18n="tb.ph3">Define</span></b><small data-i18n="tb.pd3">Product definition through first insights</small></span><span class="ph" style="--c:#CDB5D1"><b><span data-i18n="tb.ph4">Ideate</span></b><small data-i18n="tb.pd4">Exploration and prototyping</small></span><span class="ph" style="--c:#F1D27F"><b><span data-i18n="tb.ph5">Landing</span></b><small data-i18n="tb.pd5">Grounding the idea into a scalable product</small></span><span class="ph" style="--c:#F4C3C3"><b><span data-i18n="tb.ph6">Measure</span></b><small data-i18n="tb.pd6">Measuring and scaling</small></span></div>
+      <div class="pstrip reveal">
+      <div class="ps" style="--c:#EF8169"><span class="ps-nm"><svg aria-hidden="true" viewBox="0 0 100 100"><use href="#sh-organize" fill="#EF8169" stroke="#EF8169"/></svg><span data-i18n="tp.0t">Organize</span></span><span class="ps-ds" data-i18n="tp.0s">Business strategy, covering every stage.</span></div>
+      <div class="ps" style="--c:#D5D78F"><span class="ps-nm"><svg aria-hidden="true" viewBox="0 0 100 100"><use href="#sh-discover" fill="#D5D78F" stroke="#D5D78F"/></svg><span data-i18n="tp.1t">Discover</span></span><span class="ps-ds" data-i18n="tp.1s">Problem definition and hypothesis.</span></div>
+      <div class="ps" style="--c:#D693C4"><span class="ps-nm"><svg aria-hidden="true" viewBox="0 0 100 100"><use href="#sh-understand" fill="#D693C4" stroke="#D693C4"/></svg><span data-i18n="tp.2t">Understand</span></span><span class="ps-ds" data-i18n="tp.2s">Research and insights.</span></div>
+      <div class="ps" style="--c:#A1D1CB"><span class="ps-nm"><svg aria-hidden="true" viewBox="0 0 100 100"><use href="#sh-define" fill="#A1D1CB" stroke="#A1D1CB"/></svg><span data-i18n="tp.3t">Define</span></span><span class="ps-ds" data-i18n="tp.3s">Product definition, first iteration.</span></div>
+      <div class="ps" style="--c:#D0B9CA"><span class="ps-nm"><svg aria-hidden="true" viewBox="0 0 100 100"><use href="#sh-ideate" fill="#D0B9CA" stroke="#D0B9CA"/></svg><span data-i18n="tp.4t">Ideate</span></span><span class="ps-ds" data-i18n="tp.4s">Explore, prototype, iterate.</span></div>
+      <div class="ps" style="--c:#F1D386"><span class="ps-nm"><svg aria-hidden="true" viewBox="0 0 100 100"><use href="#sh-landing" fill="#F1D386" stroke="#F1D386"/></svg><span data-i18n="tp.5t">Landing</span></span><span class="ps-ds" data-i18n="tp.5s">Ground the idea in a scalable product.</span></div>
+      <div class="ps" style="--c:#F4C5BD"><span class="ps-nm"><svg aria-hidden="true" viewBox="0 0 100 100"><use href="#sh-measure" fill="#F4C5BD" stroke="#F4C5BD"/></svg><span data-i18n="tp.6t">Measure</span></span><span class="ps-ds" data-i18n="tp.6s">Measure and scale the product.</span></div>
+    </div>
     </div>
 
     <div class="tb-how reveal">
@@ -2363,7 +2410,7 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
 <section class="page-head" aria-labelledby="oi-h">
   <div class="wrap">
     <a class="crumb" href="articles" data-i18n="ar.back">← All articles &amp; publications</a>
-    <p class="eyebrow" data-i18n="oi.k">Research synthesis · Futurium × SRH Berlin · 2026</p>
+    <p class="eyebrow ar-meta" data-i18n="oi.k">Research synthesis · Futurium × SRH Berlin · 2026</p>
     <h1 id="oi-h" data-i18n="oi.t">How Berlin relates to AI, <em>mapped on one poster</em>.</h1>
     <p class="lead" data-i18n="oi.l">This A1 infographic was the deliverable of our research and synthesis phase for Futurium. It condenses 100+ conversations about AI literacy, trust and the future into one picture — and today it hangs in Futurium’s offices, where the team uses it to understand the people who visit the museum and its Open Lab Nights.</p>
   </div>
@@ -2411,6 +2458,10 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
     </section>
   </div>
 </section>
+<div class="wrap"><div class="next-case ar-next">
+    <a class="btn btn-ghost" href="articles">← <span data-i18n="ar.all">All articles</span></a>
+    <a class="btn btn-dark" href="articles-kaleidoscope"><span data-i18n="ar.nx">Next article:</span> <span data-i18n="ar.n1">Futures Kaleidoscope</span> →</a>
+  </div></div>
 <div style="height:60px"></div>
 </div>
 
@@ -2420,7 +2471,7 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
     <a class="crumb" href="articles" data-i18n="ar.back">← All articles &amp; publications</a>
     <article class="pub reveal">
       <div class="pub-meta">
-        <p class="eyebrow" data-i18n="ar.p1k">Publication · 2025/2026 · 172 pages</p>
+        <p class="eyebrow ar-meta" data-i18n="ar.p1k">Publication · 2025/2026 · 172 pages</p>
         <h2>Futures Kaleidoscope</h2>
         <p class="pub-by" data-i18n="ar.p1a">Sofía Guevara, Anshu Kumari &amp; Felipe Medina · SRH Berlin, M.A. Strategic Design · Project partner: Futurium</p>
         <p data-i18n="ar.p1p">How strategic design and speculative futures methods can support public AI literacy through participatory experiences — from interviews, surveys and cultural probes to the game played at Futurium.</p>
@@ -2434,6 +2485,10 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
     <p class="pub-note" data-i18n="ar.note">Preview of the first 20 pages, shown as double-page spreads like the printed layout. Open the full publication in original quality on Google Drive.</p>
   </div>
 </section>
+<div class="wrap"><div class="next-case ar-next">
+    <a class="btn btn-ghost" href="articles-futurium">← <span data-i18n="ar.n0">How Berlin relates to AI</span></a>
+    <a class="btn btn-dark" href="articles-cerropoqui"><span data-i18n="ar.nx">Next article:</span> <span data-i18n="ar.n2">Cerro Poqui</span> →</a>
+  </div></div>
 <div style="height:60px"></div>
 </div>
 
@@ -2443,7 +2498,7 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
     <a class="crumb" href="articles" data-i18n="ar.back">← All articles &amp; publications</a>
     <article class="pub reveal">
       <div class="pub-meta">
-        <p class="eyebrow" data-i18n="ar.p2k">Publication · Vol. 17 · December 2021 · 60 pages</p>
+        <p class="eyebrow ar-meta" data-i18n="ar.p2k">Publication · Vol. 17 · December 2021 · 60 pages</p>
         <h2 data-i18n="ar.p2t">Santuario de la Naturaleza Cerro Poqui</h2>
         <p class="pub-by" data-i18n="ar.p2a">Design &amp; Landscape Workshop, Diego Portales University · Group 4: Sofía Guevara Bascuñán, Martín Leiva, Raúl Moya, Catalina Vega</p>
         <p data-i18n="ar.p2p">A case study on graphic standards, infrastructure and wayfinding for a nature sanctuary in central Chile — the project that is now being built.</p>
@@ -2457,6 +2512,10 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
     <p class="pub-note" data-i18n="ar.note">Preview of the first 20 pages, shown as double-page spreads like the printed layout. Open the full publication in original quality on Google Drive.</p>
   </div>
 </section>
+<div class="wrap"><div class="next-case ar-next">
+    <a class="btn btn-ghost" href="articles-kaleidoscope">← <span data-i18n="ar.n1">Futures Kaleidoscope</span></a>
+    <a class="btn btn-dark" href="articles-futurium"><span data-i18n="ar.nx">Next article:</span> <span data-i18n="ar.n0">How Berlin relates to AI</span> →</a>
+  </div></div>
 <div style="height:60px"></div>
 </div>
 
@@ -2521,7 +2580,7 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
 <section style="padding-top:40px" aria-labelledby="sk-title">
   <div class="wrap">
     <div class="sec-head reveal"><div><p class="eyebrow" data-i18n="sk.k">Toolkit</p><h2 id="sk-title" data-i18n="sk.t">Tools &amp; specialties</h2></div></div>
-    <div class="skills reveal"><div class="skc"><svg aria-hidden="true"><use href="#sh-ideate" fill="#CDB5D1" stroke="#CDB5D1"/></svg><h4 data-i18n="sk.1">Design &amp; prototyping</h4><div class="chips"><span>Figma</span><span>FigJam</span><span>Framer</span><span>Adobe Creative Suite</span><span>Wireframing</span><span>Interactive prototypes</span><span>Design systems &amp; UI kits</span><span>HTML/CSS</span></div></div><div class="skc"><svg aria-hidden="true"><use href="#sh-discover" fill="#C5CC8E" stroke="#C5CC8E"/></svg><h4 data-i18n="sk.2">AI &amp; automation</h4><div class="chips"><span>Claude</span><span>ChatGPT</span><span>Gemini</span><span>Perplexity</span><span>Figma Make</span><span>AI-assisted synthesis</span><span>AI feature testing</span><span>Prompt design</span></div></div><div class="skc"><svg aria-hidden="true"><use href="#sh-understand" fill="#C98FC9" stroke="#C98FC9"/></svg><h4 data-i18n="sk.3">Research</h4><div class="chips"><span>Interviews</span><span>Usability testing</span><span>Heuristic evaluation</span><span>Card sorting</span><span>Surveys</span><span>Cultural probes</span><span>Maze</span></div></div><div class="skc"><svg aria-hidden="true"><use href="#sh-organize" fill="#EE8366" stroke="#EE8366"/></svg><h4 data-i18n="sk.4">Methodologies</h4><div class="chips"><span>Design Thinking</span><span>Double Diamond</span><span>Lean Inception</span><span>Agile · Scrum</span><span>Service blueprint</span><span>Journey mapping</span><span>Futures thinking</span><span>Scenario building</span><span>Systems thinking</span></div></div><div class="skc"><svg aria-hidden="true"><use href="#sh-measure" fill="#F2B9B6" stroke="#F2B9B6"/></svg><h4 data-i18n="sk.5">Analysis &amp; measurement</h4><div class="chips"><span>Google Analytics</span><span>Microsoft Clarity</span><span>Looker Studio</span><span>HEART</span><span>CSAT · CES</span><span>Google Sheets</span></div></div><div class="skc"><svg aria-hidden="true"><use href="#sh-define" fill="#9DD0CC" stroke="#9DD0CC"/></svg><h4 data-i18n="sk.6">Management &amp; strategy</h4><div class="chips"><span>Roadmaps</span><span>OKRs</span><span>User stories</span><span>Prioritisation</span><span>DesignOps</span><span>Jira</span><span>Monday</span></div></div><div class="skc"><svg aria-hidden="true"><use href="#sh-landing" fill="#F1D27F" stroke="#F1D27F"/></svg><h4 data-i18n="sk.7">Collaboration</h4><div class="chips"><span>Workshop facilitation</span><span>Miro</span><span>Slack</span><span>Notion</span><span>Storytelling</span><span>Stakeholder management</span><span>Multidisciplinary team leadership</span><span>Negotiation</span></div></div><div class="skc"><svg aria-hidden="true"><use href="#sh-understand" fill="#C98FC9" stroke="#C98FC9"/></svg><h4 data-i18n="sk.8">Accessibility</h4><div class="chips"><span>WCAG 2.2</span><span>Stark</span><span>Inclusive content</span></div></div></div>
+    <div class="skills reveal"><div class="skc"><span class="ski" style="--c:#CDB5D1" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l6 8-6 10-6-10z"/><circle cx="12" cy="11" r="1.6"/><path d="M12 3v6.4"/></svg></span><h4 data-i18n="sk.1">Design &amp; prototyping</h4><div class="chips"><span>Figma</span><span>FigJam</span><span>Framer</span><span>Adobe Creative Suite</span><span>Wireframing</span><span>Interactive prototypes</span><span>Design systems &amp; UI kits</span><span>HTML/CSS</span></div></div><div class="skc"><span class="ski" style="--c:#C5CC8E" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 3c.6 4 2 5.4 6 6-4 .6-5.4 2-6 6-.6-4-2-5.4-6-6 4-.6 5.4-2 6-6z"/><path d="M18 14c.3 1.8.9 2.4 2.7 2.7-1.8.3-2.4.9-2.7 2.7-.3-1.8-.9-2.4-2.7-2.7 1.8-.3 2.4-.9 2.7-2.7z"/></svg></span><h4 data-i18n="sk.2">AI &amp; automation</h4><div class="chips"><span>Claude</span><span>ChatGPT</span><span>Gemini</span><span>Perplexity</span><span>Figma Make</span><span>AI-assisted synthesis</span><span>AI feature testing</span><span>Prompt design</span></div></div><div class="skc"><span class="ski" style="--c:#C98FC9" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5"/><path d="M8 10.5a2.5 2.5 0 0 1 2.5-2.5"/></svg></span><h4 data-i18n="sk.3">Research</h4><div class="chips"><span>Interviews</span><span>Usability testing</span><span>Heuristic evaluation</span><span>Card sorting</span><span>Surveys</span><span>Cultural probes</span><span>Maze</span></div></div><div class="skc"><span class="ski" style="--c:#EE8366" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 12l4.75-6 4.75 6-4.75 6z"/><path d="M12 12l4.75-6 4.75 6-4.75 6z"/></svg></span><h4 data-i18n="sk.4">Methodologies</h4><div class="chips"><span>Design Thinking</span><span>Double Diamond</span><span>Lean Inception</span><span>Agile · Scrum</span><span>Service blueprint</span><span>Journey mapping</span><span>Futures thinking</span><span>Scenario building</span><span>Systems thinking</span></div></div><div class="skc"><span class="ski" style="--c:#F2B9B6" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M6.5 20v-5M11 20v-8M15.5 20v-6M20 20V8" /><path d="M5 10l5-4 4 3 6-5"/></svg></span><h4 data-i18n="sk.5">Analysis &amp; measurement</h4><div class="chips"><span>Google Analytics</span><span>Microsoft Clarity</span><span>Looker Studio</span><span>HEART</span><span>CSAT · CES</span><span>Google Sheets</span></div></div><div class="skc"><span class="ski" style="--c:#9DD0CC" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 4h11l-2 3.5 2 3.5H5"/><path d="M9 21h-4"/></svg></span><h4 data-i18n="sk.6">Management &amp; strategy</h4><div class="chips"><span>Roadmaps</span><span>OKRs</span><span>User stories</span><span>Prioritisation</span><span>DesignOps</span><span>Jira</span><span>Monday</span></div></div><div class="skc"><span class="ski" style="--c:#F1D27F" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M2.5 19c.6-3.3 2.8-5 5.5-5s4.9 1.7 5.5 5"/><path d="M14 14.3c.8-.3 1.6-.4 2.5-.4 2.4 0 4.3 1.5 4.8 4.6"/></svg></span><h4 data-i18n="sk.7">Collaboration</h4><div class="chips"><span>Workshop facilitation</span><span>Miro</span><span>Slack</span><span>Notion</span><span>Storytelling</span><span>Stakeholder management</span><span>Multidisciplinary team leadership</span><span>Negotiation</span></div></div><div class="skc"><span class="ski" style="--c:#B9C3F0" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="7" r="1.3"/><path d="M7.5 9.8l4.5 1 4.5-1"/><path d="M12 10.8v3.2l-2.5 4.5M12 14l2.5 4.5"/></svg></span><h4 data-i18n="sk.8">Accessibility</h4><div class="chips"><span>WCAG 2.2</span><span>Stark</span><span>Inclusive content</span></div></div></div>
   </div>
 </section>
 <section style="padding-top:40px" aria-labelledby="edu-title">
@@ -2531,7 +2590,7 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
         <li><span class="cy">2025–2027</span><b data-i18n="ab.e1">M.A. Strategic Design</b><span class="cw">SRH Berlin University of Applied Sciences</span></li>
         <li><span class="cy">2019–2024</span><b data-i18n="ab.e2">Professional Degree in Industrial Design</b><span class="cw" data-i18n="ab.e2w">Diego Portales University, Chile</span></li>
       </ul></div>
-      <div><h4 data-i18n="ab.cert">Certifications</h4><ul class="certs"><li><span class="cy">2025</span><b>Product Design in AI: Artificial Intelligence and Users</b><span class="cw">Udemy</span></li><li><span class="cy">2025</span><b>McKinsey.org Forward Program</b><span class="cw">McKinsey &amp; Company</span></li><li><span class="cy">2024</span><b>Data &amp; Analytics</b><span class="cw">2Brains Academy</span></li><li><span class="cy">2024</span><b>Master Strategic Thinking and Problem Solving Skills</b><span class="cw">Udemy</span></li><li><span class="cy">2024</span><b>How to Present, Win Over Your Audience and Persuade</b><span class="cw">Udemy</span></li><li><span class="cy">2024</span><b>Critical Thinking Strategies for Better Decisions</b><span class="cw">Udemy</span></li><li><span class="cy">2024</span><b>Communication Skills: Improve Your Communication</b><span class="cw">Udemy</span></li><li><span class="cy">2023</span><b>Design Systems: Foundations &amp; Practices</b><span class="cw">2Brains Academy</span></li><li><span class="cy">2023</span><b>Information Architecture (IA) Fundamentals</b><span class="cw">Udemy</span></li><li><span class="cy">2022–23</span><b>How to Design for Accessibility: for UX Designers (WCAG 2.2)</b><span class="cw">Udemy</span></li><li><span class="cy">2022</span><b>Accessible Digital Experience Design</b><span class="cw">2Brains Academy</span></li></ul></div>
+      <div><h4 data-i18n="ab.cert">Certifications</h4><ul class="certs"><li><span class="cy">2025</span><b>Product Design in AI: Artificial Intelligence and Users</b><span class="cw">Udemy</span></li><li><span class="cy">2025</span><b>McKinsey.org Forward Program</b><span class="cw">McKinsey &amp; Company</span></li><li><span class="cy">2024</span><b>Data &amp; Analytics</b><span class="cw">2Brains Academy</span></li></ul><details class="cert-more"><summary><span class="more" data-i18n="ab.cmore">See all certifications (+8)</span><span class="less" data-i18n="ab.cless">Show fewer</span><span class="chev" aria-hidden="true">↓</span></summary><ul class="certs"><li><span class="cy">2024</span><b>Master Strategic Thinking and Problem Solving Skills</b><span class="cw">Udemy</span></li><li><span class="cy">2024</span><b>How to Present, Win Over Your Audience and Persuade</b><span class="cw">Udemy</span></li><li><span class="cy">2024</span><b>Critical Thinking Strategies for Better Decisions</b><span class="cw">Udemy</span></li><li><span class="cy">2024</span><b>Communication Skills: Improve Your Communication</b><span class="cw">Udemy</span></li><li><span class="cy">2023</span><b>Design Systems: Foundations &amp; Practices</b><span class="cw">2Brains Academy</span></li><li><span class="cy">2023</span><b>Information Architecture (IA) Fundamentals</b><span class="cw">Udemy</span></li><li><span class="cy">2022–23</span><b>How to Design for Accessibility: for UX Designers (WCAG 2.2)</b><span class="cw">Udemy</span></li><li><span class="cy">2022</span><b>Accessible Digital Experience Design</b><span class="cw">2Brains Academy</span></li></ul></details></div>
     </div>
   </div>
 </section>
@@ -3438,6 +3497,7 @@ setLang('en');
   Object.assign(ES,{"ar.lead2": "Artefactos de investigación y publicaciones de mis proyectos. Estoy preparando textos sobre diseño estratégico, futuros e IA.", "ar.f0": "Todo · 3", "ar.f1": "Artefactos de investigación · 1", "ar.f2": "Publicaciones · 2", "ar.f3": "Artículos · pronto", "ar.ft": "Nuevo · Artefacto de investigación · 2026", "ar.fh": "Cómo Berlín se relaciona con la IA, <em>en un póster</em>", "ar.fp": "El entregable de investigación y síntesis para Futurium: más de 100 conversaciones convertidas en una infografía A1, que hoy está en las oficinas de Futurium.", "ar.fm": "71 encuestas · 20 entrevistas · 10 expertos · 8 frameworks", "ar.fc": "Explorar la infografía →", "ar.p1k2": "Publicación · 172 páginas", "ar.p1s": "Todo el proceso detrás del juego, desde la investigación hasta el Open Lab Night.", "ar.flip": "Hojear →", "ar.p2k2": "Publicación · 60 páginas · 2021", "ar.p2s": "Normas gráficas, infraestructura y señalética para un santuario de la naturaleza.", "ar.back": "← Todos los artículos y publicaciones", "oi.ai1t": "Alfabetización en IA", "oi.ai1h": "Usar IA no es entenderla", "oi.ai1p": "La mayoría no sabe explicar cómo funciona la IA, por mucho que la use, y muchos subestiman sus implicancias.", "oi.see": "Verlo en el póster →", "oi.ai2t": "Confianza", "oi.ai2h": "La confianza no sigue al uso", "oi.ai2p": "No hay relación entre cuánto se confía en la IA y cuánto se usa. Lo habitual es una dependencia desconfiada.", "oi.ai3t": "Curiosidad", "oi.ai3h": "Una brecha de curiosidad", "oi.ai3p": "Sea cual sea su opinión, la mayoría no quiere saber más sobre IA, por ansiedad o por aburrimiento.", "oi.ai4t": "Percepción", "oi.ai4h": "La formación no decide", "oi.ai4p": "Creativa, técnica, académica o corporativa: la formación no predijo la percepción. Conocer las implicancias, sí.", "oi.ai5t": "Consentimiento", "oi.ai5h": "La ilusión de elegir", "oi.ai5p": "La gente siente que su consentimiento se ignora. Salirse parece imposible y la presión por adoptar IA sigue creciendo.", "oi.ai6t": "Futuros", "oi.ai6h": "Los futuros malos se sienten más cerca", "oi.ai6p": "Los escenarios negativos se esperan en 5 a 10 años; los positivos parecen utopías a más de 20 años.", "oi.w1h": "Una imagen compartida del visitante", "oi.w1p": "Personas como Emma, la profesora crítica, y Marc, el adoptante entusiasta, le dieron al equipo de Futurium un lenguaje común sobre quién entra al museo y por qué.", "oi.w2h": "Evidencia que dio forma al juego", "oi.w2p": "La mayoría no quiere aprender más sobre IA, por ansiedad o aburrimiento, y la confianza no sigue al uso. Por eso la experiencia tenía que ser un juego, no una charla.", "oi.w3h": "De los miedos de hoy a los futuros", "oi.w3p": "Las predicciones de los participantes a 5, 10 y 20 años se convirtieron en un cono de futuros: la materia prima de los escenarios del Open Lab Night.", "oi.w4h": "Sigue en uso, en la pared", "oi.w4p": "Impreso en A1, el póster cuelga en las oficinas de Futurium como referencia para planificar programas y Open Lab Nights.", "oi.k": "Síntesis de investigación · Futurium × SRH Berlin · 2026", "oi.t": "Cómo Berlín se relaciona con la IA, <em>en un solo póster</em>.", "oi.l": "Esta infografía A1 fue el entregable de nuestra fase de investigación y síntesis para Futurium. Condensa más de 100 conversaciones sobre alfabetización en IA, confianza y futuro en una sola imagen, y hoy está colgada en las oficinas de Futurium, donde el equipo la usa para entender a quienes visitan el museo y sus Open Lab Nights.", "oi.zb": "Ampliar", "oi.cap": "“Either we’re good or we’re f***ed”: póster A1, 841 × 594 mm. Haz clic para explorarlo en pantalla completa, capítulo por capítulo, o lee los insights clave más abajo.", "oi.l1": "Lo que encontramos", "oi.ih": "Insights rápidos <em>en un minuto</em>", "oi.hk": "La oportunidad que llevamos al juego", "oi.hp": "¿Cómo podríamos abordar las preocupaciones de las personas sobre la IA con conversaciones abiertas, para que se sientan vistas y escuchadas y puedan usarla de forma más consciente?", "oi.s1": "cree que la IA es útil, pero que debe gestionarse con cuidado", "oi.s2": "no confía en que la IA tome decisiones que afecten a personas", "oi.s3": "teme cómo la IA puede afectar su trabajo o estudios", "oi.l2": "Por qué importó", "oi.wh": "Por qué esta síntesis <em>importó</em>", "oi.l3": "Cómo llegamos ahí", "oi.mh": "La base", "oi.m1": "respuestas a la encuesta", "oi.m2": "entrevistas 1:1 en profundidad", "oi.m3": "entrevistas a expertos", "oi.m4": "observaciones AEIOU y sondas culturales", "oi.m5": "frameworks de síntesis", "oi.ck": "Equipo y créditos", "oi.cp": "Valentina Álvarez, Sahana Elango, Sofía Guevara, Rasmus Volden · M.A. Strategic Design, SRH Berlin University of Applied Sciences · Prof. Androschin, Prof. Leihener · Partner del proyecto: Futurium", "oi.cc": "Ver el caso Futurium →", "oi.close": "✕ Cerrar", "oi.fit": "Ajustar", "oi.hint": "Desplázate o arrastra para moverte · elige un capítulo para saltar a él"});
   Object.assign(ES,{"tp.0t": "Organizar", "tp.0s": "Estrategia en cada etapa", "tp.1t": "Descubrir", "tp.1s": "Problema e hipótesis", "tp.2t": "Entender", "tp.2s": "Investigación e insights", "tp.3t": "Definir", "tp.3s": "Estrategia, roadmap, métricas", "tp.4t": "Idear", "tp.4s": "Explorar, prototipar, iterar", "tp.5t": "Aterrizar", "tp.5s": "Sistemas, handoff, lanzamiento", "tp.6t": "Medir", "tp.6s": "Datos, feedback, aprendizaje"});
   Object.assign(ES,{"rs.stg": "Dos etapas", "rs.stg0": "Estuve en MiRedSalud desde su primer lanzamiento hasta su evolución como producto en uso. Cada etapa necesitó un enfoque distinto.", "rs.s1k": "Etapa 1 · Lanzamiento · oct 2022 – jul 2023", "rs.s1h": "Construir el portal desde cero", "rs.ak": "Enfoque", "rs.s1a": "Guiado por la investigación: entender a los pacientes y al negocio antes de definir el producto.", "rs.s1i1": "12 entrevistas a stakeholders y un workshop de co-diseño con más de 15 personas del negocio", "rs.s1i2": "17 entrevistas a pacientes (Fonasa e Isapre), arquetipos y journeys", "rs.s1i3": "Matrices de uso y de flujos, arquitectura de información y user flows", "rs.s1i4": "UX/UI del primer lanzamiento: resultados de exámenes, agendamiento, registro y login", "rs.s2k": "Etapa 2 · Evolución · ene 2024 – abr 2025", "rs.s2h": "Hacer crecer un producto en uso", "rs.s2a": "Guiado por datos e iterativo: medir, sumar funcionalidades y actualizar la UI release a release, sobre la misma base.", "rs.s2i1": "Nuevas funcionalidades, sin cambiar la base del sitio", "rs.s2i2": "UI actualizada en secciones clave y un design system documentado", "rs.s2i3": "Medición HEART con Clarity, Looker Studio y CSAT dentro del producto", "rs.s2i4": "Pruebas de usabilidad en cada release", "rs.both": "Mismo producto, misma diseñadora: del primer lanzamiento a su evolución.", "rs.ts1": "Etapa 1 · Lanzamiento", "rs.ts12": "Etapas 1 y 2", "rs.ts2": "Etapa 2 · Evolución"});
+  Object.assign(ES,{"tp.0t": "Organizar", "tp.0s": "Estrategia de negocio que cubre cada etapa.", "tp.1t": "Descubrir", "tp.1s": "Definición del problema e hipótesis.", "tp.2t": "Entender", "tp.2s": "Investigación e insights.", "tp.3t": "Definir", "tp.3s": "Definición del producto, primera iteración.", "tp.4t": "Idear", "tp.4s": "Explorar, prototipar, iterar.", "tp.5t": "Aterrizar", "tp.5s": "Bajar la idea a un producto escalable.", "tp.6t": "Medir", "tp.6s": "Medir y escalar el producto.", "ap.band": "Capa de IA · distintas plataformas según lo que necesita cada fase y cada proyecto: potencian al equipo y su criterio, no los reemplazan", "ap.bandgo": "Ver el proceso", "ar.nx": "Siguiente artículo:", "ar.all": "Todos los artículos", "ar.n0": "Cómo Berlín se relaciona con la IA", "ar.n1": "Futures Kaleidoscope", "ar.n2": "Cerro Poqui", "ab.cmore": "Ver todas las certificaciones (+8)", "ab.cless": "Ver menos"});
   const TITLES = {home:'', work:'Work', 'case-minsal':'Ministry of Health case', 'case-tgr':'National Treasury case', 'case-redsalud':'MiRedSalud case', 'case-futurium':'Futurium case', 'case-conagenda':'ConAgenda case', 'case-cerropoqui':'Cerro Poqui case', approach:'Approach', artefacts:'Artefacts', articles:'Articles', 'articles-futurium':'Futurium research infographic', 'articles-kaleidoscope':'Futures Kaleidoscope publication', 'articles-cerropoqui':'Cerro Poqui publication', about:'About', contact:'Contact'};
   const nodes=[...document.querySelectorAll('[data-i18n]')];
   const EN={}; nodes.forEach(n=>{ if(!(n.dataset.i18n in EN)) EN[n.dataset.i18n]=n.innerHTML });
@@ -3620,7 +3680,7 @@ setLang('en');
 
   // section tags: active while they cross the middle band of the screen
   const tagIO=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('is-active',e.isIntersecting)),{rootMargin:'-30% 0px -45% 0px'});
-  document.querySelectorAll('.eyebrow').forEach(el=>tagIO.observe(el));
+  document.querySelectorAll('.eyebrow').forEach(el=>{ if(!el.classList.contains('ar-meta')) tagIO.observe(el); });
 
   // reveal on scroll
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
