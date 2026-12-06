@@ -2111,7 +2111,7 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
           <div class="ln-d-proj" hidden><b class="ln-d-pk"></b><span class="ln-d-pn"></span><a class="ln-d-pa" href="#"></a></div>
         </div>
         <div class="ln-d-side">
-          <div><span class="ln-d-sk ln-d-tk"></span><div class="chips ln-d-tools"></div><a class="ln-d-tb" href="artefacts"></a></div>
+          <div><span class="ln-d-sk ln-d-tk"></span><div class="chips ln-d-tools"></div></div>
           <div><span class="ln-d-sk ln-d-uk"></span><p class="ln-d-use"></p></div>
           <div class="ln-d-ai"><span class="ai-k ln-d-aik"></span><p></p></div>
         </div>
@@ -2805,7 +2805,7 @@ function renderLine() {
   $('.ln-d-shape').innerHTML = `<use href="#sh-${D.SH[S.sel]}" fill="${D.C[S.sel]}" stroke="${D.C[S.sel]}"/>`;
   $('.ln-d-k').textContent = `${u.phase} ${S.sel + 1} ${u.of} 7 · ${ph.n}`;
   $('.ln-d-h').textContent = ph.h; $('.ln-d-p').textContent = ph.p;
-  $('.ln-d-tk').textContent = u.tools; $('.ln-d-tb').textContent = tx().tbs; $('.ln-d-tools').innerHTML = ph.t.map(x => `<span>${x}</span>`).join('');
+  $('.ln-d-tk').textContent = u.tools; $('.ln-d-tools').innerHTML = ph.t.map(x => `<span>${x}</span>`).join('');
   $('.ln-d-uk').textContent = u.use; $('.ln-d-use').textContent = ph.u;
   $('.ln-d-aik').textContent = u.ai; $('.ln-d-ai p').textContent = ph.ai;
   const pj = $('.ln-d-proj');
