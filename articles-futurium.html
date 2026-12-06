@@ -783,6 +783,7 @@ footer a{color:var(--bg)}
 .research .src{grid-column:1/-1;font-size:13px;color:var(--muted)}
 .research .src a{color:var(--ink)}
 .teaser.t6{grid-template-columns:repeat(6,minmax(0,1fr))}
+.teaser.t7{grid-template-columns:repeat(7,minmax(0,1fr))}
 .teaser .tshape{width:40px;height:40px;display:block;margin-bottom:12px;transition:transform .4s}
 .teaser a:hover .tshape{transform:rotate(-12deg) scale(1.1)}
 .ai-note{margin-top:16px}
@@ -975,6 +976,194 @@ footer a{color:var(--bg)}
 .lb p{color:#eee;font-size:14.5px;max-width:900px;text-align:center;margin:0}
 .lb-close{position:absolute;top:max(14px,env(safe-area-inset-top,0px));right:max(14px,env(safe-area-inset-right,0px));width:46px;height:46px;border-radius:50%;border:1.5px solid #fff;background:none;color:#fff;font-size:22px;cursor:pointer}
 .lb-close:hover{background:#fff;color:var(--ink)}
+
+/* ===== Approach v3: one line shaped by the project ===== */
+.ap-v3{--ai:#4B62D8;--ai-soft:#DCE1F8;--loop:#D9704F}
+.ap-v3 section.sec{padding:clamp(56px,7vw,96px) 0 0}
+.ap-v3 section#method{padding-top:clamp(30px,3.5vw,48px)}
+.ap-v3 section.cta{padding:clamp(48px,7vw,96px) 0}
+.ap-v3 .page-head .lead + .lead{margin-top:10px}
+.ap-v3 .eyebrow.ai::before{background:var(--ai)}
+.ap-v3 .chips span{font-size:14px;padding:5px 12px;border-radius:99px;background:rgba(255,255,255,.8);border:1px solid rgba(20,20,20,.2)}
+.ap-v3 .impact h2 em{color:var(--lime)}
+.ap-v3 .ap-award{margin-top:22px;color:#BDB7AC;font-size:14px}
+.ap-v3 .ln-sw-k em,.ap-v3 .sec-head h2 em{color:var(--blue)}
+.ap-v3 .impact .sec-head h2 em{color:var(--lime)}
+.ap-v3 .eyebrow.ai::before{background:var(--ai)}
+.ap-v3 .sec{padding-top:clamp(56px,7vw,96px)}
+.ap-v3 .m-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 28px;align-items:end;margin-bottom:18px}
+.ap-v3 #method{position:relative;isolation:isolate;padding-bottom:clamp(36px,5vw,64px);margin-top:clamp(36px,5vw,64px)}
+.ap-v3 #method::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:var(--bg-2);z-index:-1}
+.ap-v3 .m-head h2{font-family:var(--display);font-size:clamp(20px,1.9vw,26px);letter-spacing:-.02em;line-height:1.15;font-weight:700}
+.ap-v3 .m-head p{grid-column:1;color:var(--muted);font-size:16.5px}
+.ap-v3 .btn-tb{grid-column:2;grid-row:1/3;display:inline-flex;align-items:center;gap:10px;border:1.5px solid var(--ink);border-radius:99px;padding:10px 18px 10px 10px;min-height:44px;text-decoration:none;font-weight:600;font-size:15px;background:#fff;white-space:nowrap}
+.ap-v3 .btn-tb:hover{background:var(--ink);color:var(--bg)}
+.ap-v3 .btn-tb svg{width:24px;height:24px}
+.ap-v3 .ln-d-tb{display:inline-block;margin-top:10px;font-weight:600;font-size:14.5px;text-decoration:none;border-bottom:1.5px solid var(--ink)}
+.ap-v3 .ln-switch{display:flex;flex-wrap:wrap;gap:2px 22px;align-items:baseline;margin:6px 0 4px}
+.ap-v3 .ln-sw-k{font-size:16px;color:var(--ink);flex-basis:100%;margin-bottom:2px}
+.ap-v3 .ln-sw-k b{font-weight:600}
+.ap-v3 .ln-switch button{appearance:none;background:none;border:0;padding:8px 0 6px;min-height:44px;font:600 clamp(16px,1.5vw,19px)/1.2 var(--display);letter-spacing:-.015em;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent}
+.ap-v3 .ln-switch button:hover{color:var(--ink)}
+.ap-v3 .ln-switch button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.ap-v3 .ln-stage{width:100vw;margin-left:calc(50% - 50vw);overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.ap-v3 .ln-stage::-webkit-scrollbar{display:none}
+.ap-v3 .ln-track{position:relative;max-width:1480px;margin:0 auto;padding:0 max(16px,2.5vw)}
+.ap-v3 .ln-bands{position:absolute;inset:0 max(16px,2.5vw);display:grid;pointer-events:none}
+.ap-v3 .ln-bands i{border-left:1px dashed #CBC3B2;transition:background .35s}
+.ap-v3 .ln-bands i:last-child{border-right:1px dashed #CBC3B2}
+.ap-v3 .ln-bands i.on{background:color-mix(in srgb,var(--c) 34%,transparent)}
+.ap-v3 .ln-bands i.hv{background:color-mix(in srgb,var(--c) 16%,transparent)}
+.ap-v3 .ln-svg{position:relative;display:block;width:100%;height:auto;overflow:visible;margin-top:18px}
+.ap-v3 .ln-shape{cursor:pointer;transform-box:fill-box;transform-origin:center;opacity:var(--o,1);transform:scaleY(var(--s,1));transition:opacity .45s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+.ap-v3 .ln-ring{transform-box:fill-box;transform-origin:center;animation:lnSpin 30s linear infinite}
+@keyframes lnSpin{to{transform:rotate(360deg)}}
+.ap-v3 .ln-line{fill:none;stroke:var(--ink);stroke-width:.4;stroke-dasharray:1;stroke-dashoffset:0}
+.ap-v3 .ln-arc{fill:none;stroke:var(--loop);stroke-width:.45;stroke-dasharray:1.6 1.4;animation:lnFlow 3s linear infinite}
+.ap-v3 .ln-head{fill:none;stroke:var(--loop);stroke-width:.55;stroke-linecap:round;stroke-linejoin:round}
+@keyframes lnFlow{to{stroke-dashoffset:6}}
+.ap-v3 .ln-prod-t{font:600 4.4px var(--sans);fill:var(--bg)}
+.ap-v3 .ln-sdot{fill:var(--ink);stroke:var(--bg);stroke-width:.8}
+.ap-v3 .ln-ast{font:700 7px var(--sans);fill:var(--loop)}
+.ap-v3 .ln:not(.in) .ln-line{stroke-dashoffset:1}
+.ap-v3 .ln:not(.in) .ln-shape{opacity:0;transform:scaleY(.2)}
+.ap-v3 .ln.in .ln-line{transition:stroke-dashoffset 1.3s cubic-bezier(.4,.1,.2,1)}
+.ap-v3 .ln.in .ln-shape[data-p="0"]{transition-delay:.05s}
+.ap-v3 .ln.in .ln-shape[data-p="1"]{transition-delay:.2s}
+.ap-v3 .ln.in .ln-shape[data-p="2"]{transition-delay:.35s}
+.ap-v3 .ln.in .ln-shape[data-p="3"]{transition-delay:.5s}
+.ap-v3 .ln.in .ln-shape[data-p="4"]{transition-delay:.65s}
+.ap-v3 .ln.in .ln-shape[data-p="5"]{transition-delay:.8s}
+.ap-v3 .ln.in .ln-shape[data-p="6"]{transition-delay:.95s}
+.ap-v3 .ln.ready .ln-shape{transition-delay:0s!important}
+.ap-v3 .ln-cols{position:relative;display:grid;padding-bottom:12px}
+.ap-v3 .ln-col{appearance:none;background:none;border:0;text-align:left;cursor:pointer;font:inherit;color:var(--ink);padding:10px 12px 8px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.ap-v3 .ln-st{font:600 11px var(--mono);letter-spacing:.06em;min-height:14px}
+.ap-v3 .ln-nm{display:flex;align-items:center;gap:8px;font:700 clamp(15px,1.45vw,20px)/1.1 var(--display);letter-spacing:-.02em}
+.ap-v3 .ln-nm svg{width:20px;height:20px;flex:none;transition:transform .4s}
+.ap-v3 .ln-col:hover .ln-nm svg,.ap-v3 .ln-col[aria-selected="true"] .ln-nm svg{transform:rotate(-12deg) scale(1.15)}
+.ap-v3 .ln-col[aria-selected="true"] .ln-nm{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.ap-v3 .ln-ds{font:400 clamp(11.5px,1vw,13px)/1.4 var(--mono);color:#4A4640}
+.ap-v3 .ln-wd{display:flex;gap:3px;min-height:8px}
+.ap-v3 .ln-wd i{width:8px;height:8px;border-radius:50%;border:1.2px solid var(--ink)}
+.ap-v3 .ln-wd i.on{background:var(--ink)}
+.ap-v3 .ln-col.low .ln-nm,.ap-v3 .ln-col.low .ln-ds{opacity:.55}
+.ap-v3 .ln-aiband{position:relative;margin:4px 0 0;display:flex;align-items:center;gap:10px;padding:9px 14px;border-radius:99px;background:repeating-linear-gradient(90deg,var(--ai-soft) 0 14px,#D5DBF8 14px 28px);color:#2A3893;font:500 13px var(--mono)}
+.ap-v3 .ln-aiband b{background:var(--ai);color:#fff;border-radius:99px;padding:2px 9px;font-weight:600}
+.ap-v3 .ln-foot{position:relative;display:flex;justify-content:flex-end;gap:8px;margin:0 0 8px;font-size:14.5px;color:var(--muted);text-align:right}
+.ap-v3 .ln-foot .ast{color:var(--loop);font-weight:700;font-size:18px;line-height:1}
+.ap-v3 .ln-hint{display:none;font:500 12px var(--mono);color:var(--muted);margin-top:8px}
+.ap-v3 .ln-detail{position:relative;margin-top:18px;background:color-mix(in srgb,var(--dc,#EF8169) 32%,#F6F2EA);border-radius:28px;padding:clamp(22px,3.4vw,44px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(22px,4.5vw,64px);transition:background .35s}
+.ap-v3 .ln-detail::before{content:"";position:absolute;top:-14px;left:var(--px,10%);width:28px;height:28px;margin-left:-14px;background:inherit;transform:rotate(45deg);border-radius:4px;transition:left .35s cubic-bezier(.2,.7,.2,1)}
+.ap-v3 .ln-d-shape{width:52px;height:52px;display:block;margin-bottom:12px}
+.ap-v3 .ln-d-k{font:500 13px var(--mono);color:var(--muted)}
+.ap-v3 .ln-d-h{font-family:var(--display);font-weight:700;font-size:clamp(28px,3.2vw,44px);letter-spacing:-.03em;line-height:1.04;margin:8px 0 14px;text-wrap:balance}
+.ap-v3 .ln-d-p{color:#3D3842;font-size:18px}
+.ap-v3 .ln-d-proj{margin-top:22px;display:flex;flex-direction:column;gap:4px;padding:2px 0 2px 16px;border-left:4px solid var(--ink)}
+.ap-v3 .ln-d-proj[hidden]{display:none}
+.ap-v3 .ln-d-pk{font:500 13px var(--mono);color:var(--muted)}
+.ap-v3 .ln-d-pa{align-self:flex-start;margin-top:4px;font-weight:600;font-size:15px;text-decoration:none;border-bottom:1.5px solid var(--ink)}
+.ap-v3 .ln-d-side{display:flex;flex-direction:column;gap:18px}
+.ap-v3 .ln-d-sk{font:500 13px var(--mono);color:var(--muted)}
+.ap-v3 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.ap-v3 .chips span{font-size:14px;padding:5px 12px;border-radius:99px;background:rgba(255,255,255,.8);border:1px solid rgba(20,20,20,.2)}
+.ap-v3 .ln-d-use{margin-top:8px;font-size:16.5px}
+.ap-v3 .ln-d-ai{border:1.5px solid var(--ai);border-radius:20px;padding:14px 16px;background:var(--ai-soft);color:#1E2A70}
+.ap-v3 .ai-k{font:600 12.5px var(--mono);background:var(--ai);color:#fff;padding:3px 10px;border-radius:99px;display:inline-block}
+.ap-v3 .ln-d-ai p{margin-top:8px;font-size:16px}
+.ap-v3 .ty-car{background:#fff;border:1.5px solid var(--ink);border-radius:32px;padding:clamp(18px,3vw,34px);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(18px,3.5vw,48px);align-items:center}
+.ap-v3 .ty-fig{display:flex;flex-direction:column;gap:12px}
+.ap-v3 #ty-svg{width:100%;height:auto;overflow:visible}
+.ap-v3 #ty-svg .ty-gh path,.ap-v3 #ty-svg .ty-gh ellipse{stroke:#B8B0A0;stroke-width:.4;stroke-dasharray:1.2 1}
+.ap-v3 #ty-svg > .ln-shape{cursor:default}
+.ap-v3 .ty-legend{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font:500 12.5px var(--mono);color:var(--muted)}
+.ap-v3 .ty-legend i{display:inline-block;width:22px;border-top:1.5px dashed #B8B0A0;vertical-align:middle;margin-right:6px}
+.ap-v3 #ty-w{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;border-top:1px solid var(--line);padding-top:10px}
+.ap-v3 #ty-w span{display:flex;flex-direction:column;gap:5px;font:400 10.5px var(--mono);color:var(--muted)}
+.ap-v3 #ty-w i{display:block;height:8px;border-radius:99px;background:var(--c);width:var(--w);transition:width .5s cubic-bezier(.2,.7,.2,1)}
+.ap-v3 .ty-side{display:flex;flex-direction:column;gap:14px;min-width:0}
+.ap-v3 #ty-tabs{display:flex;flex-wrap:wrap;gap:4px 16px}
+.ap-v3 #ty-tabs button{appearance:none;background:none;border:0;border-bottom:2px solid transparent;padding:6px 0;min-height:40px;font:500 13px var(--mono);color:var(--muted);cursor:pointer}
+.ap-v3 #ty-tabs button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.ap-v3 #ty-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:0}
+.ap-v3 #ty-track::-webkit-scrollbar{display:none}
+.ap-v3 .ty-sl{flex:0 0 100%;scroll-snap-align:start;display:flex;flex-direction:column;gap:12px;padding-right:2px}
+.ap-v3 .ty-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.ap-v3 .ty-sl h3{font-family:var(--display);font-size:clamp(26px,2.6vw,34px);letter-spacing:-.03em;line-height:1.05}
+.ap-v3 .ty-case{font:500 13px var(--mono);color:var(--muted)}
+.ap-v3 .ty-sl p{font-size:17px;color:#3D3842}
+.ap-v3 .ty-meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14.5px}
+.ap-v3 .ty-meta b{font-weight:600}
+.ap-v3 .ty-meta .ast{color:var(--loop);font-weight:700}
+.ap-v3 .ty-act{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.ap-v3 .ty-act button,.ap-v3 .ty-act a{border:1.5px solid var(--ink);border-radius:99px;padding:9px 16px;min-height:44px;display:inline-flex;align-items:center;font-weight:600;font-size:14.5px;background:none;cursor:pointer;text-decoration:none}
+.ap-v3 .ty-act button{background:var(--ink);color:var(--bg)}
+.ap-v3 .ty-act button:hover{background:var(--blue);border-color:var(--blue)}
+.ap-v3 .ty-act a:hover{background:var(--ink);color:var(--bg)}
+.ap-v3 .ty-nav{display:flex;align-items:center;gap:10px}
+.ap-v3 .ty-nav button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:#fff;font-size:18px;cursor:pointer}
+.ap-v3 .ty-nav button:hover:not(:disabled){background:var(--ink);color:var(--bg)}
+.ap-v3 .ty-nav button:disabled{opacity:.35;cursor:not-allowed}
+.ap-v3 #ty-count{font:500 13px var(--mono);color:var(--muted)}
+.ap-v3 .era{background:#fff;border:1.5px solid var(--ink);border-radius:36px;padding:clamp(22px,4vw,48px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:clamp(20px,4vw,56px)}
+.ap-v3 .era h2{font-family:var(--display);font-size:clamp(30px,3.4vw,44px);letter-spacing:-.035em;line-height:1.08;margin-top:16px}
+.ap-v3 .era>div>p{color:var(--muted);margin-top:12px;font-size:16.5px}
+.ap-v3 .era ol{list-style:none}
+.ap-v3 .era li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px;padding:18px 0;border-bottom:1px solid var(--line);font-size:16.5px;color:#3D3842}
+.ap-v3 .era li strong{display:block;font:700 clamp(19px,1.8vw,23px)/1.2 var(--display);letter-spacing:-.02em;color:var(--ink);margin-bottom:4px}
+.ap-v3 .era li b{font:700 40px/1 var(--display);color:var(--ai);letter-spacing:-.03em}
+.ap-v3 .era li.src{display:block;font-size:14.5px;color:var(--muted);border-bottom:0}
+.ap-v3 .out{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:30px;border-top:1px solid #3a3a3a}
+.ap-v3 .o{padding:24px 22px 24px 0;border-bottom:1px solid #3a3a3a;display:flex;flex-direction:column;gap:8px}
+.ap-v3 .o:not(:nth-child(3n+1)){padding-left:22px;border-left:1px solid #3a3a3a}
+.ap-v3 .o b{font:600 clamp(44px,5vw,68px)/1 var(--display);letter-spacing:-.045em}
+.ap-v3 .o p{color:#E8E3DA;font-size:16px}
+.ap-v3 .o small{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.ap-v3 .o small span{display:inline-flex;align-items:center;gap:6px;font:500 12px var(--mono);border:1px solid #555;border-radius:99px;padding:3px 10px;color:#D9D3C8}
+.ap-v3 .o small i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+@media (max-width:860px){.ap-v3 .ln-track{min-width:900px}
+.ap-v3 .ln-hint{display:block}
+.ap-v3 .ln-stage{scroll-snap-type:x proximity}
+.ap-v3 .ln-col{scroll-snap-align:center}
+.ap-v3 .ln-detail{grid-template-columns:1fr}
+.ap-v3 .ln-foot{justify-content:flex-start;text-align:left}
+.ap-v3 .era,.ap-v3 .ty-car{grid-template-columns:1fr}
+.ap-v3 .m-head{grid-template-columns:1fr}
+.ap-v3 .btn-tb{grid-column:1;grid-row:auto;justify-self:start}
+.ap-v3 .out{grid-template-columns:1fr 1fr}
+.ap-v3 .o:not(:nth-child(3n+1)){padding-left:0;border-left:0}
+.ap-v3 .o:nth-child(even){padding-left:18px;border-left:1px solid #3a3a3a}}
+@media (max-width:560px){.ap-v3 #ty-w span{font-size:0;gap:0}
+.ap-v3 .out{grid-template-columns:1fr}
+.ap-v3 .o:nth-child(even){padding-left:0;border-left:0}
+.ap-v3 .era li{grid-template-columns:1fr;gap:6px}}
+@media (prefers-reduced-motion:reduce){.ap-v3 .ln-ring,.ap-v3 .ln-arc{animation:none}.ap-v3 *{transition:none!important}}
+.ap-v3 .cta{position:relative;isolation:isolate;margin-top:clamp(56px,7vw,96px);padding:clamp(48px,7vw,96px) 0;text-align:center}
+.ap-v3 .cta::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:var(--bg-2);z-index:-1}
+.ap-v3 .cta-shapes{display:flex;justify-content:center;gap:10px;margin-bottom:22px}
+.ap-v3 .cta-shapes svg{width:34px;height:34px;transition:transform .4s}
+.ap-v3 .cta:hover .cta-shapes svg:nth-child(odd){transform:rotate(-14deg) scale(1.1)}
+.ap-v3 .cta:hover .cta-shapes svg:nth-child(even){transform:rotate(12deg) scale(1.1)}
+.ap-v3 .cta h2{font-family:var(--display);font-size:clamp(36px,5.4vw,76px);letter-spacing:-.045em;line-height:1;font-weight:600;margin:18px auto 18px;max-width:1000px;text-wrap:balance}
+.ap-v3 .cta h2 em{color:var(--blue)}
+.ap-v3 .cta p{font-size:clamp(18px,1.6vw,21px);color:var(--muted);max-width:780px;margin:0 auto}
+.ap-v3 .cta-act{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:30px}
+.ap-v3 .cta-act a{display:inline-flex;align-items:center;border:1.5px solid var(--ink);border-radius:99px;padding:15px 26px;min-height:48px;font-weight:600;font-size:16px;text-decoration:none;transition:transform .2s,background .2s,color .2s}
+.ap-v3 .cta-act a:hover{transform:translateY(-2px)}
+.ap-v3 .cta-act .dark{background:var(--ink);color:var(--bg)}
+.ap-v3 .cta-act .dark:hover{background:var(--blue);border-color:var(--blue)}
+.ap-v3 .cta-act .ghost:hover{background:var(--ink);color:var(--bg)}
+@media (prefers-reduced-motion:reduce){.ap-v3 .cta-act a:hover{transform:none}}
+.ap-v3 .out{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid #3a3a3a}
+.ap-v3 .o{padding:24px 22px 24px 0;border-bottom:1px solid #3a3a3a;display:flex;flex-direction:column;gap:8px}
+.ap-v3 .o:not(:nth-child(3n+1)){padding-left:22px;border-left:1px solid #3a3a3a}
+.ap-v3 .o b{font:600 clamp(44px,5vw,68px)/1 var(--display);letter-spacing:-.045em}
+.ap-v3 .o p{color:#E8E3DA;font-size:16px}
+.ap-v3 .o small{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.ap-v3 .o small span{display:inline-flex;align-items:center;gap:6px;font:500 12px var(--mono);border:1px solid #555;border-radius:99px;padding:3px 10px;color:#D9D3C8}
+.ap-v3 .o small i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+
+.teaser.t7 a:hover{background:color-mix(in srgb,var(--c) 38%,#fff)!important;color:var(--ink)!important}
 /* ===== mobile QA fixes ===== */
 .w{max-width:100%}
 .tb-facts b{flex:none;min-width:76px}
@@ -1177,13 +1366,14 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
       <h2 id="teaser-title" data-i18n="ap.title">Beyond screens: <em>how I work</em>.</h2></div>
       <p data-i18n="ap.intro">Design is the visible part. Most of the value is decided earlier — in what we choose to build, for whom, and how we'll know it worked.</p>
     </div>
-    <div class="teaser t6 reveal">
-      <a href="approach"><svg class="tshape" aria-hidden="true"><use href="#sh-discover" fill="#C5CC8E" stroke="#C5CC8E"/></svg><span class="n">01</span><b data-i18n="a1.t">Discover</b><span class="s" data-i18n="a1.s">Research &amp; data</span></a>
-      <a href="approach"><svg class="tshape" aria-hidden="true"><use href="#sh-understand" fill="#C98FC9" stroke="#C98FC9"/></svg><span class="n">02</span><b data-i18n="a2.t">Align</b><span class="s" data-i18n="a2.s">Workshops &amp; stakeholders</span></a>
-      <a href="approach"><svg class="tshape" aria-hidden="true"><use href="#sh-define" fill="#9DD0CC" stroke="#9DD0CC"/></svg><span class="n">03</span><b data-i18n="a3.t">Define</b><span class="s" data-i18n="a3.s">Strategy, roadmap, metrics</span></a>
-      <a href="approach"><svg class="tshape" aria-hidden="true"><use href="#sh-ideate" fill="#CDB5D1" stroke="#CDB5D1"/></svg><span class="n">04</span><b data-i18n="a4.t">Prototype</b><span class="s" data-i18n="a4.s">Concepts &amp; fast prototypes</span></a>
-      <a href="approach"><svg class="tshape" aria-hidden="true"><use href="#sh-landing" fill="#F1D27F" stroke="#F1D27F"/></svg><span class="n">05</span><b data-i18n="a5.t">Deliver</b><span class="s" data-i18n="a5.s">Systems, handoff, rollout</span></a>
-      <a href="approach"><svg class="tshape" aria-hidden="true"><use href="#sh-measure" fill="#F2B9B6" stroke="#F2B9B6"/></svg><span class="n">06</span><b data-i18n="a6.t">Measure</b><span class="s" data-i18n="a6.s">Data, feedback &amp; learning</span></a>
+    <div class="teaser t6 t7 reveal">
+      <a href="approach" style="--c:#EF8169"><svg class="tshape" aria-hidden="true"><use href="#sh-organize" fill="#EF8169" stroke="#EF8169"/></svg><span class="n">01</span><b data-i18n="tp.0t">Organize</b><span class="s" data-i18n="tp.0s">Strategy across every stage</span></a>
+      <a href="approach" style="--c:#D5D78F"><svg class="tshape" aria-hidden="true"><use href="#sh-discover" fill="#D5D78F" stroke="#D5D78F"/></svg><span class="n">02</span><b data-i18n="tp.1t">Discover</b><span class="s" data-i18n="tp.1s">Problem and hypotheses</span></a>
+      <a href="approach" style="--c:#D693C4"><svg class="tshape" aria-hidden="true"><use href="#sh-understand" fill="#D693C4" stroke="#D693C4"/></svg><span class="n">03</span><b data-i18n="tp.2t">Understand</b><span class="s" data-i18n="tp.2s">Research and insights</span></a>
+      <a href="approach" style="--c:#A1D1CB"><svg class="tshape" aria-hidden="true"><use href="#sh-define" fill="#A1D1CB" stroke="#A1D1CB"/></svg><span class="n">04</span><b data-i18n="tp.3t">Define</b><span class="s" data-i18n="tp.3s">Strategy, roadmap, metrics</span></a>
+      <a href="approach" style="--c:#D0B9CA"><svg class="tshape" aria-hidden="true"><use href="#sh-ideate" fill="#D0B9CA" stroke="#D0B9CA"/></svg><span class="n">05</span><b data-i18n="tp.4t">Ideate</b><span class="s" data-i18n="tp.4s">Explore, prototype, iterate</span></a>
+      <a href="approach" style="--c:#F1D386"><svg class="tshape" aria-hidden="true"><use href="#sh-landing" fill="#F1D386" stroke="#F1D386"/></svg><span class="n">06</span><b data-i18n="tp.5t">Landing</b><span class="s" data-i18n="tp.5s">Systems, handoff, rollout</span></a>
+      <a href="approach" style="--c:#F4C5BD"><svg class="tshape" aria-hidden="true"><use href="#sh-measure" fill="#F4C5BD" stroke="#F4C5BD"/></svg><span class="n">07</span><b data-i18n="tp.6t">Measure</b><span class="s" data-i18n="tp.6s">Data, feedback, learning</span></a>
     </div>
     <p class="ai-note"><a class="ai-link" href="approach"><span class="ai-plus" aria-hidden="true">+</span><span data-i18n="ap.ai3">See how I use AI at every stage</span><span aria-hidden="true">→</span></a></p>
   </div>
@@ -1870,117 +2060,90 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
 
 <!-- ================= APPROACH ================= -->
 <div class="view" data-view="approach">
+<div class="ap-v3">
 <section class="page-head" aria-labelledby="ap-h">
   <div class="wrap">
     <span class="ghost" aria-hidden="true">process</span>
-    <p class="eyebrow" data-i18n="ap.eyebrow">Approach</p>
-    <h1 id="ap-h" data-i18n="ap.title">Beyond screens: <em>how I work</em>.</h1>
-    <p class="lead" data-i18n="ap.intro">Design is the visible part. Most of the value is decided earlier — in what we choose to build, for whom, and how we'll know it worked.</p>
+    <p class="eyebrow" data-at="eyebrow">Approach</p>
+    <h1 id="ap-h" data-at="h1">One line, <em>shaped</em> by the project.</h1>
+    <p class="lead" data-at="lead1"></p>
+    <p class="lead" data-at="lead2"></p>
   </div>
 </section>
-<section class="approach" style="padding:60px 0 70px" aria-label="Process diagram">
-  <div class="wrap">
-    <div class="flow reveal">
-      <div class="flow-nodes" role="tablist" aria-label="Approach stages">
-<button class="node" role="tab" id="t1" aria-controls="p1" aria-selected="true" style="--c:#C5CC8E"><svg class="nshape" aria-hidden="true"><use href="#sh-discover" fill="#C5CC8E" stroke="#C5CC8E"/></svg><span class="nn">01</span><b data-i18n="a1.t">Discover</b><small data-i18n="a1.s">Research &amp; data</small><span class="ai-dot" aria-hidden="true">AI</span></button>
-<button class="node" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1" style="--c:#C98FC9"><svg class="nshape" aria-hidden="true"><use href="#sh-understand" fill="#C98FC9" stroke="#C98FC9"/></svg><span class="nn">02</span><b data-i18n="a2.t">Align</b><small data-i18n="a2.s">Workshops &amp; stakeholders</small><span class="ai-dot" aria-hidden="true">AI</span></button>
-<button class="node" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1" style="--c:#9DD0CC"><svg class="nshape" aria-hidden="true"><use href="#sh-define" fill="#9DD0CC" stroke="#9DD0CC"/></svg><span class="nn">03</span><b data-i18n="a3.t">Define</b><small data-i18n="a3.s">Strategy, roadmap, metrics</small><span class="ai-dot" aria-hidden="true">AI</span></button>
-<button class="node" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1" style="--c:#CDB5D1"><svg class="nshape" aria-hidden="true"><use href="#sh-ideate" fill="#CDB5D1" stroke="#CDB5D1"/></svg><span class="nn">04</span><b data-i18n="a4.t">Prototype</b><small data-i18n="a4.s">Concepts &amp; fast prototypes</small><span class="ai-dot" aria-hidden="true">AI</span></button>
-<button class="node" role="tab" id="t5" aria-controls="p5" aria-selected="false" tabindex="-1" style="--c:#F1D27F"><svg class="nshape" aria-hidden="true"><use href="#sh-landing" fill="#F1D27F" stroke="#F1D27F"/></svg><span class="nn">05</span><b data-i18n="a5.t">Deliver</b><small data-i18n="a5.s">Systems, handoff, rollout</small><span class="ai-dot" aria-hidden="true">AI</span></button>
-<button class="node" role="tab" id="t6" aria-controls="p6" aria-selected="false" tabindex="-1" style="--c:#F2B9B6"><svg class="nshape" aria-hidden="true"><use href="#sh-measure" fill="#F2B9B6" stroke="#F2B9B6"/></svg><span class="nn">06</span><b data-i18n="a6.t">Measure</b><small data-i18n="a6.s">Data, feedback &amp; learning</small><span class="ai-dot" aria-hidden="true">AI</span></button>
+<div class="wrap">
+  <section class="sec" id="method" aria-labelledby="m-h">
+    <div class="m-head"><h2 id="m-h" data-at="mH"></h2><p data-at="mP"></p><a class="btn-tb" href="artefacts"><svg aria-hidden="true" viewBox="0 0 100 100"><use href="#sh-organize" fill="#EF8169" stroke="#EF8169"/></svg><span data-at="tb"></span> →</a></div>
+    <div class="ln" id="ln">
+      <div id="method-line" style="scroll-margin-top:80px"></div>
+      <div class="ln-switch" role="group" aria-label="Project type"></div>
+      <div class="ln-stage">
+        <div class="ln-track">
+          <div class="ln-bands" aria-hidden="true"></div>
+          <svg class="ln-svg" viewBox="15 50 307 70" role="img" aria-labelledby="ln-svg-t"><title id="ln-svg-t">Process line</title>
+        <defs>
+          <linearGradient id="ln-g-org" x1="20" y1="86" x2="150" y2="86" gradientUnits="userSpaceOnUse"><stop stop-color="#EF8169"/><stop offset=".55" stop-color="#EF8169" stop-opacity=".75"/><stop offset="1" stop-color="#EF8169" stop-opacity="0"/></linearGradient>
+          <linearGradient id="ln-g-mea" x1="232" y1="85" x2="322" y2="85" gradientUnits="userSpaceOnUse"><stop stop-color="#F4C5BD"/><stop offset="1" stop-color="#F4C5BD" stop-opacity="0"/></linearGradient>
+        </defs>
+        <g class="ln-shape" data-p="0"><path d="M149.604 84.9469C148.973 87.3856 111.958 112.261 77.443 112.261C42.9278 112.261 14.9478 100.032 14.9478 84.9469C14.9478 69.8617 42.9278 57.6328 77.443 57.6328C111.958 57.6328 150.236 82.5081 149.604 84.9469Z" fill="url(#ln-g-org)"/></g>
+        <g class="ln-shape" data-p="6"><path d="M231.049 85.7033C231.049 70.8944 253.171 66.5507 278.287 66.5507C303.402 66.5507 322 70.8944 322 85.7033C322 100.512 301.64 103.898 276.524 103.898C251.409 103.898 231.049 100.512 231.049 85.7033Z" fill="url(#ln-g-mea)"/></g>
+        <g class="ln-shape" data-p="1"><path d="M149.61 84.9451C149.246 86.2889 127.929 99.9957 108.051 99.9957C88.1733 99.9957 72.0591 93.2573 72.0591 84.9451C72.0591 76.6329 88.1733 69.8945 108.051 69.8945C127.929 69.8945 149.974 83.6013 149.61 84.9451Z" fill="#D5D78F"/></g>
+        <g class="ln-shape" data-p="2"><path d="M146.901 84.9458C146.709 85.5928 135.469 92.1924 124.988 92.1924C114.507 92.1924 106.01 88.948 106.01 84.9458C106.01 80.9436 114.507 77.6992 124.988 77.6992C135.469 77.6992 147.092 84.2988 146.901 84.9458Z" fill="#D693C4"/></g>
+        <g class="ln-shape" data-p="3"><path d="M183.644 85.1039C183.644 90.1383 176.782 94.2195 168.317 94.2195C159.852 94.2195 145.446 89.6617 142.38 85.1039C145.829 80.8499 159.852 75.9883 168.317 75.9883C176.782 75.9883 183.644 80.0695 183.644 85.1039Z" fill="#A1D1CB"/></g>
+        <g class="ln-shape" data-p="5"><ellipse cx="255.723" cy="84.9459" rx="25.3818" ry="13.3783" fill="#F1D386"/></g>
+        <g class="ln-shape" data-p="4"><g class="ln-ring" fill="#D0B9CA"><path d="M222.685 85.7017C222.144 82.3101 219.583 77.5576 216.921 74.8633L215.234 78.8132L210.743 79.7415C212.439 81.4583 213.516 83.5055 213.861 85.6665L218.407 87.1746L222.685 85.7017Z"/><path d="M214.263 72.7812C210.852 70.6804 204.834 68.717 200.544 68.293L201.84 71.8477L200.555 75.2445C203.288 75.5147 205.859 76.3692 208.032 77.7078L212.768 76.3071L214.263 72.7812Z"/><path d="M196.815 68.2227C192.526 68.6519 186.513 70.6748 183.106 72.7797L187.737 74.0757L189.272 77.6671C191.443 76.326 194.032 75.4735 196.765 75.2001L198.313 71.8459L196.815 68.2227Z"/><path d="M180.458 74.875C177.809 77.577 175.22 82.3203 174.694 85.7134L179.277 83.5544L183.512 85.7217C183.847 83.5597 185.002 81.5232 186.689 79.8015L185.27 76.0291L180.458 74.875Z"/><path d="M174.755 88.6673C175.309 92.0576 177.788 96.8175 180.459 99.5057L182.098 95.8148L186.691 94.5791C184.989 92.8663 183.928 90.8275 183.575 88.6673L179.278 86.6172L174.755 88.6673Z"/><path d="M182.95 101.6C186.361 103.701 192.524 105.732 196.815 106.157L194.788 102.505L196.815 99.1364C194.081 98.8659 191.462 98.0615 189.289 96.7227L184.565 98.0455L182.95 101.6Z"/><path d="M200.553 106.155C204.841 105.719 210.86 103.709 214.262 101.598L209.946 99.9953L208.039 96.6953C205.872 98.0401 203.285 98.8968 200.553 99.1748L198.665 102.782L200.553 106.155Z"/><path d="M216.911 99.5052C219.567 96.8076 222.14 92.076 222.675 88.6838L218.408 89.9618L213.853 88.6836C213.513 90.845 212.439 92.8935 210.747 94.6123L212.063 98.6019L216.911 99.5052Z"/></g></g>
+        <path class="ln-line" d="M15 85H322" pathLength="1"/>
+        <g class="ln-loops" aria-hidden="true"></g>
+        <g class="ln-prod" aria-hidden="true"><ellipse cx="236.1" cy="84.7" rx="22" ry="7.6" fill="#141414"/><text class="ln-prod-t" x="236.1" y="86.3" text-anchor="middle">Product</text></g>
+        <g class="ln-marks"></g>
+      </svg>
+          <div class="ln-cols" role="tablist" aria-label="Phases"></div>
+          <p class="ln-foot"><span class="ast" aria-hidden="true">*</span><span></span></p>
+          <p class="ln-aiband"><b>AI</b><span data-at="band"></span></p>
+        </div>
       </div>
-      <div class="ai-rail" aria-hidden="true"><span data-i18n="ap.rail">AI layer · research, synthesis, prototyping, QA and measurement — with human judgement at every decision</span></div>
-      <svg class="loop" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M960 6 C 960 50, 900 54, 500 54 S 40 50, 40 6" fill="none" stroke="#141414" stroke-width="1.4" stroke-dasharray="5 6" vector-effect="non-scaling-stroke"/><path d="M34 14 L40 4 L46 14" fill="none" stroke="#141414" stroke-width="1.4" vector-effect="non-scaling-stroke"/></svg>
-      <p class="loop-lbl" data-i18n="ap.loop">Learnings from real usage feed the next discovery</p>
+      <p class="ln-hint"></p>
+      <div class="ln-detail" id="ln-detail" role="tabpanel" tabindex="0" aria-live="polite">
+        <div>
+          <svg class="ln-d-shape" aria-hidden="true" viewBox="0 0 100 100"></svg>
+          <span class="ln-d-k"></span><h3 class="ln-d-h"></h3><p class="ln-d-p"></p>
+          <div class="ln-d-proj" hidden><b class="ln-d-pk"></b><span class="ln-d-pn"></span><a class="ln-d-pa" href="#"></a></div>
+        </div>
+        <div class="ln-d-side">
+          <div><span class="ln-d-sk ln-d-tk"></span><div class="chips ln-d-tools"></div><a class="ln-d-tb" href="artefacts"></a></div>
+          <div><span class="ln-d-sk ln-d-uk"></span><p class="ln-d-use"></p></div>
+          <div class="ln-d-ai"><span class="ai-k ln-d-aik"></span><p></p></div>
+        </div>
+      </div>
     </div>
-    <div class="flow-panels">
-<div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" tabindex="0">
-  <svg class="panel-shape" aria-hidden="true"><use href="#sh-discover" fill="#C5CC8E" stroke="#C5CC8E"/></svg>
-  <span class="counter"><b>1</b>/6</span>
-  <h3 data-i18n="a1.h">Research that changes decisions, not just slides.</h3>
-  <p data-i18n="a1.p">Interviews, benchmarking, analytics and usability testing to find the real friction — not the assumed one.</p>
-  <div class="ai-box"><span class="badge ai" data-i18n="ap.ai">AI in this stage</span><p data-i18n="a1.ai">AI drafts transcripts, clusters survey answers and speeds up desk research. I read the raw data and validate every theme myself — synthesis stays human.</p></div>
-  <div class="tools"><span>Interviews</span><span>Heuristic evaluation</span><span>Journey mapping</span><span>Google Analytics</span><span>Clarity</span><span>AI transcription &amp; clustering</span></div>
-  <div class="evidence"><span class="badge" data-i18n="ev">Use cases</span><p data-i18n="a1.e">8 interviews, a heuristic evaluation of 4 platforms and a team journey map set the experience baseline for the Ministry of Health.</p></div>
-</div>
-<div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" tabindex="0" hidden>
-  <svg class="panel-shape" aria-hidden="true"><use href="#sh-understand" fill="#C98FC9" stroke="#C98FC9"/></svg>
-  <span class="counter"><b>2</b>/6</span>
-  <h3 data-i18n="a2.h">Getting everyone to the same page — and keeping them there.</h3>
-  <p data-i18n="a2.p">Lean Inception, co-design and alignment workshops that turn competing priorities into a shared plan.</p>
-  <div class="ai-box"><span class="badge ai" data-i18n="ap.ai">AI in this stage</span><p data-i18n="a2.ai">AI helps me prepare agendas, generate “How might we…” variants and turn whiteboards into clean summaries the same day — so the room spends its time deciding, not documenting.</p></div>
-  <div class="tools"><span>Lean Inception</span><span>Co-design</span><span>Miro + Miro AI</span><span>Facilitation</span><span>Sync &amp; Solve deck</span></div>
-  <div class="evidence"><span class="badge" data-i18n="ev">Use cases</span><p data-i18n="a2.e">Lean Inception workshops for the National Treasury; co-design and prioritisation sessions for Telecomité, Teleinformes and Teleinterconsulta.</p></div>
-</div>
-<div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" tabindex="0" hidden>
-  <svg class="panel-shape" aria-hidden="true"><use href="#sh-define" fill="#9DD0CC" stroke="#9DD0CC"/></svg>
-  <span class="counter"><b>3</b>/6</span>
-  <h3 data-i18n="a3.h">Strategy, roadmaps and metrics that define “good”.</h3>
-  <p data-i18n="a3.p">Value propositions, prioritised roadmaps, user stories and success metrics (HEART, CES) so teams know what to build next.</p>
-  <div class="ai-box"><span class="badge ai" data-i18n="ap.ai">AI in this stage</span><p data-i18n="a3.ai">I use AI as a sparring partner: stress-testing scenarios, drafting user stories and acceptance criteria, and checking metrics for blind spots. The trade-offs and the final call are mine and the team’s.</p></div>
-  <div class="tools"><span>HEART framework</span><span>Roadmapping</span><span>OKRs</span><span>User stories</span><span>Jira</span><span>Looker Studio</span></div>
-  <div class="evidence"><span class="badge" data-i18n="ev">Use cases</span><p data-i18n="a3.e">A HEART measurement matrix for MiRedSalud, designed to be replicated across every feature of the portal.</p></div>
-</div>
-<div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" tabindex="0" hidden>
-  <svg class="panel-shape" aria-hidden="true"><use href="#sh-ideate" fill="#CDB5D1" stroke="#CDB5D1"/></svg>
-  <span class="counter"><b>4</b>/6</span>
-  <h3 data-i18n="a4.h">From idea to something people can touch — in days, not weeks.</h3>
-  <p data-i18n="a4.p">Concepts, flows and prototypes tested early with real users, in Figma or directly in code when that’s faster.</p>
-  <div class="ai-box"><span class="badge ai" data-i18n="ap.ai">AI in this stage</span><p data-i18n="a4.ai">AI prototyping tools (Figma Make, Claude) let me test working prototypes and content variants early. A shared design brief — tokens, patterns, tone — keeps AI output consistent with the system.</p></div>
-  <div class="tools"><span>Figma</span><span>Figma Make</span><span>Claude</span><span>Maze</span><span>Usability testing</span><span>Wireframing</span></div>
-  <div class="evidence"><span class="badge" data-i18n="ev">Use cases</span><p data-i18n="a4.e">Weekly wireframe validation with real users before moving to UI in ConAgenda; low-, AI- and high-fidelity tests for the Futures Kaleidoscope.</p></div>
-</div>
-<div class="panel" role="tabpanel" id="p5" aria-labelledby="t5" tabindex="0" hidden>
-  <svg class="panel-shape" aria-hidden="true"><use href="#sh-landing" fill="#F1D27F" stroke="#F1D27F"/></svg>
-  <span class="counter"><b>5</b>/6</span>
-  <h3 data-i18n="a5.h">Design systems and rollout — all the way to production.</h3>
-  <p data-i18n="a5.p">End-to-end UX/UI, accessible design systems (WCAG 2.2), developer handoff, QA test cases and user acceptance testing.</p>
-  <div class="ai-box"><span class="badge ai" data-i18n="ap.ai">AI in this stage</span><p data-i18n="a5.ai">AI helps me audit accessibility and contrast, draft QA test cases and write handoff documentation from components — I review each one against real devices and real data.</p></div>
-  <div class="tools"><span>Design systems</span><span>Angular Material</span><span>WCAG 2.2 · Stark</span><span>DesignOps</span><span>QA &amp; UAT</span></div>
-  <div class="evidence"><span class="badge" data-i18n="ev">Use cases</span><p data-i18n="a5.e">Created and scaled the National Treasury’s official design system and led QA/UAT; 20+ features shipped to production in MiRedSalud.</p></div>
-</div>
-<div class="panel" role="tabpanel" id="p6" aria-labelledby="t6" tabindex="0" hidden>
-  <svg class="panel-shape" aria-hidden="true"><use href="#sh-measure" fill="#F2B9B6" stroke="#F2B9B6"/></svg>
-  <span class="counter"><b>6</b>/6</span>
-  <h3 data-i18n="a6.h">Measure, learn, and feed the next loop.</h3>
-  <p data-i18n="a6.p">Analytics, satisfaction surveys (CSAT, CES) and post-launch testing turn real usage into the next round of evidence.</p>
-  <div class="ai-box"><span class="badge ai" data-i18n="ap.ai">AI in this stage</span><p data-i18n="a6.ai">AI summarises open feedback, spots anomalies in dashboards and helps test AI features against real scenarios — accuracy, ethics and tone included.</p></div>
-  <div class="tools"><span>CSAT · CES</span><span>Google Analytics</span><span>Clarity</span><span>Looker Studio</span><span>AI testing</span></div>
-  <div class="evidence"><span class="badge" data-i18n="ev">Use cases</span><p data-i18n="a6.e">MiRedSalud: +3,596% registrations in one year, +20% CES and −15% process abandonment after redesigning results visualisation.</p></div>
-</div>
+  </section>
+
+  <section class="sec" id="types-sec" aria-labelledby="t-h">
+    <div class="sec-head reveal"><div><p class="eyebrow" data-at="tEy"></p><h2 id="t-h" data-at="tH"></h2></div><p data-at="tP"></p></div>
+    <div class="ty-car reveal" role="region" aria-roledescription="carousel" aria-labelledby="t-h">
+      <div class="ty-fig"><svg id="ty-svg" viewBox="15 50 307 70" role="img"></svg><p class="ty-legend"><span><i></i><span id="ty-base"></span></span><span id="ty-count"></span></p><div id="ty-w"></div></div>
+      <div class="ty-side"><div id="ty-tabs" role="group"></div><div id="ty-track" tabindex="0"></div><div class="ty-nav"><button type="button" id="ty-prev">←</button><button type="button" id="ty-next">→</button></div></div>
     </div>
-    <div class="research reveal">
-      <div class="research-h"><p class="eyebrow" data-i18n="ap.rk">What's changing</p><h3 data-i18n="ap.rt">How product design works in the AI era</h3></div>
-      <ul class="rlist">
-        <li><b>91%</b><span data-i18n="ap.r1">of designers say AI tools help them improve their work; 89% say they work faster (Figma, State of the Designer 2026).</span></li>
-        <li><b>⇢</b><span data-i18n="ap.r2">AI compresses the design process rather than eliminating it: experienced designers still go through the same steps, just faster (Nielsen Norman Group).</span></li>
-        <li><b>→</b><span data-i18n="ap.r3">The linear “research → Figma → handoff → measure” is turning into a loop where product, design and engineering prototype together — often in code, with shared design briefs that AI can read.</span></li>
-        <li><b>!</b><span data-i18n="ap.r4">AI synthesis still falls short of human analysis, so judgement, research rigour and storytelling matter more, not less (NN/g).</span></li>
-      </ul>
-      <p class="src"><span data-i18n="ap.src">Sources:</span> <a href="https://www.figma.com/reports/state-of-the-designer-2026/" target="_blank" rel="noopener">Figma · State of the Designer 2026</a> · <a href="https://www.figma.com/blog/2026-ai-report/" target="_blank" rel="noopener">Figma · 2026 AI report</a> · <a href="https://www.nngroup.com/articles/ai-work-study-guide/" target="_blank" rel="noopener">NN/g · AI &amp; UX work study guide</a> · <a href="https://www.nngroup.com/articles/future-proof-designer/" target="_blank" rel="noopener">NN/g · The future-proof designer</a></p>
-    </div>
-  </div>
-</section>
-<section class="impact" aria-label="Impact">
+  </section>
+
+  <section class="sec" id="era" aria-labelledby="e-h">
+    <div class="era reveal"><div><span class="eyebrow ai" data-at="eEy"></span><h2 id="e-h" data-at="eH"></h2><p data-at="eP"></p></div><ol id="era-list"></ol></div>
+  </section>
+</div>
+<section class="impact" aria-labelledby="o-h">
   <div class="wrap">
-    <div class="award" aria-hidden="true">
-      <svg viewBox="0 0 150 150"><defs><path id="ring2-2" d="M75,75 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs>
-        <text><textPath href="#ring2-2">CHILE DISEÑO AWARDS ✦ 2024 ✦ CHILE DISEÑO AWARDS ✦ 2024 ✦ </textPath></text></svg>
-      <div class="award-core"><span><em>×2</em>awards</span></div>
-    </div>
-    <div class="sec-head reveal">
-      <div><p class="eyebrow" data-i18n="im.eyebrow">Impact</p>
-      <h2 data-i18n="im.title">Outcomes, <em>not</em> outputs.</h2></div>
-    </div>
-    <div class="stats reveal">
-      <div class="stat"><b>3,596<em>%</em></b><p data-i18n="im.1">growth in user registrations in one year for RedSalud</p></div>
-      <div class="stat"><b>+20<em>%</em></b><p data-i18n="im.2">Customer Effort Score improvement on the MiRedSalud portal</p></div>
-      <div class="stat"><b>−15<em>%</em></b><p data-i18n="im.3">process abandonment after redesigning data visualisation</p></div>
-      <div class="stat"><b>7</b><p data-i18n="im.4">national digital health platforms diagnosed for the Ministry of Health</p></div>
-    </div>
+    <div class="sec-head reveal"><div><p class="eyebrow" data-at="oEy"></p><h2 id="o-h" data-at="oH"></h2></div><p data-at="oP"></p></div>
+    <div class="out reveal" id="out"></div>
+    <p class="k ap-award" data-at="award"></p>
   </div>
 </section>
-<div style="height:60px"></div>
+<div class="wrap">
+  <section class="cta" id="contact-cta" aria-labelledby="c-h">
+    <div class="cta-shapes" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#sh-organize" fill="#EF8169" stroke="#EF8169"/></svg><svg viewBox="0 0 100 100"><use href="#sh-discover" fill="#D5D78F" stroke="#D5D78F"/></svg><svg viewBox="0 0 100 100"><use href="#sh-understand" fill="#D693C4" stroke="#D693C4"/></svg><svg viewBox="0 0 100 100"><use href="#sh-define" fill="#A1D1CB" stroke="#A1D1CB"/></svg><svg viewBox="0 0 100 100"><use href="#sh-ideate" fill="#D0B9CA" stroke="#D0B9CA"/></svg><svg viewBox="0 0 100 100"><use href="#sh-landing" fill="#F1D386" stroke="#F1D386"/></svg><svg viewBox="0 0 100 100"><use href="#sh-measure" fill="#F4C5BD" stroke="#F4C5BD"/></svg></div>
+    <span class="eyebrow" data-at="cEy"></span><h2 id="c-h" data-at="cH"></h2><p data-at="cP"></p>
+    <div class="cta-act"><a class="dark" href="contact" data-at="cA"></a><a class="ghost" href="work" data-at="cB"></a></div>
+  </section>
+</div>
+</div>
 </div>
 
 <!-- ================= ARTEFACTS ================= -->
@@ -2392,6 +2555,346 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
     <nav aria-label="Footer"><a href="#top" data-i18n="ft.top">Back to top ↑</a></nav>
   </div>
 </footer>
+<script>
+/* Approach v3 · one line shaped by the project */
+
+/* Approach · "one line" component data + renderer. Shared by the preview and the site. */
+window.LN_DATA = (() => {
+  const C = ['#EF8169','#D5D78F','#D693C4','#A1D1CB','#D0B9CA','#F1D386','#F4C5BD'];
+  const SH = ['organize','discover','understand','define','ideate','landing','measure'];
+  const PH = {
+    en: [
+      { n:'Organize', d:'Business strategy, covering every stage.',
+        h:'Set up the project so people can decide together.',
+        p:'Goals, scope, stakeholders, rituals and timelines: the strategy that runs underneath every phase, from kickoff to launch.',
+        ai:'AI drafts agendas, plans and status summaries, so meetings are spent deciding, not documenting.',
+        t:['Kickoff','Lean Inception','Product vision & scope','Roadmap','Business Model Canvas','Retrospective'],
+        u:'Lean Inception workshops for the National Treasury; co-design and prioritisation sessions for Telecomité, Teleinformes and Teleinterconsulta.' },
+      { n:'Discover', d:'Problem definition and hypothesis.',
+        h:'Find the problem worth solving.',
+        p:'Desk research, stakeholder interviews and data to frame the problem and the first hypotheses, before anyone draws a screen.',
+        ai:'AI speeds up desk research and transcription. I read the raw material myself.',
+        t:['Stakeholder interviews','Stakeholder map','Benchmark','Cultural probe','Certainty/Uncertainty matrix'],
+        u:'9 stakeholder interviews and 2 consultations with similar public projects framed the National Treasury portal.' },
+      { n:'Understand', d:'Research and insights.',
+        h:'Turn research into insights the team trusts.',
+        p:'Interviews, journeys, heuristics and analytics, synthesised with the team into the few insights that change decisions.',
+        ai:'AI clusters answers and surfaces patterns; I check every theme against the data.',
+        t:['User interviews','Journey map','Service blueprint','User persona','Clustering'],
+        u:'Interviews, a heuristic evaluation and a team journey across 7 national platforms led to 8 cross-cutting insights for the Ministry of Health.' },
+      { n:'Define', d:'Product definition, first iteration.',
+        h:'Strategy, roadmaps and metrics that define “good”.',
+        p:'Value propositions, prioritised roadmaps, user stories and success metrics (HEART, CES): the narrow point where the team agrees what to build.',
+        ai:'AI is a sparring partner for scenarios, user stories and acceptance criteria. The trade-offs and the final call stay with the team.',
+        t:['How Might We','Golden circle','Information architecture','Card sorting','Fibonacci scale','HEART framework'],
+        u:'A HEART measurement matrix for MiRedSalud, designed to be replicated across every feature of the portal.' },
+      { n:'Ideate', d:'Explore, prototype, iterate.',
+        h:'From idea to something people can touch, in days.',
+        p:'Concepts, flows and prototypes tested early with real users, in Figma or directly in code. This is where the line loops back to Define or Understand.',
+        ai:'Figma Make and Claude let me test working prototypes and content variants early, guided by a shared design brief.',
+        t:['Crazy 8s','Idea blossom','Clear idea napkin','User flow','Role play prototype','User testing'],
+        u:'Weekly wireframe validation with real users for ConAgenda; four rounds of testing for the Futures Kaleidoscope.' },
+      { n:'Landing', d:'Ground the idea in a scalable product.',
+        h:'Ground the idea in a product that scales.',
+        p:'End-to-end UX/UI, accessible design systems (WCAG 2.2), developer handoff, QA test cases and user acceptance testing.',
+        ai:'AI helps audit accessibility, draft QA test cases and write handoff docs. I check each one on real devices and data.',
+        t:['Profiling the concept','Handoff','DoD & DoR','Cost calculation','AI testing'],
+        u:'The National Treasury’s official design system and QA/UAT; 20+ features shipped to production in MiRedSalud.' },
+      { n:'Measure', d:'Measure and scale the product.',
+        h:'Measure, learn and feed the next loop.',
+        p:'Analytics, satisfaction surveys (CSAT, CES) and post-launch testing turn real usage into the evidence for the next round.',
+        ai:'AI summarises open feedback and spots anomalies in dashboards, and helps test AI features for accuracy, ethics and tone.',
+        t:['HEART framework','SUS','Heatmap','A/B testing','CPA','AI testing'],
+        u:'MiRedSalud: +3,596% registrations in one year, +20% CES and −15% process abandonment.' }
+    ],
+    es: [
+      { n:'Organizar', d:'Estrategia de negocio que cubre cada etapa.',
+        h:'Preparar el proyecto para que el equipo decida en conjunto.',
+        p:'Objetivos, alcance, stakeholders, rituales y plazos: la estrategia que acompaña cada fase, del kickoff al lanzamiento.',
+        ai:'La IA prepara agendas, planes y resúmenes de avance, para que las reuniones se usen en decidir y no en documentar.',
+        t:['Kickoff','Lean Inception','Visión y alcance del producto','Roadmap','Business Model Canvas','Retrospectiva'],
+        u:'Workshops Lean Inception para la Tesorería; sesiones de co-diseño y priorización para Telecomité, Teleinformes y Teleinterconsulta.' },
+      { n:'Descubrir', d:'Definición del problema e hipótesis.',
+        h:'Encontrar el problema que vale la pena resolver.',
+        p:'Investigación de escritorio, entrevistas con stakeholders y datos para enmarcar el problema y las primeras hipótesis, antes de dibujar una pantalla.',
+        ai:'La IA acelera la investigación de escritorio y las transcripciones. El material en bruto lo leo yo.',
+        t:['Entrevistas a stakeholders','Mapa de stakeholders','Benchmark','Sonda cultural','Matriz de certezas/incertezas'],
+        u:'9 entrevistas a stakeholders y 2 consultas a proyectos públicos similares enmarcaron el portal de la Tesorería.' },
+      { n:'Entender', d:'Investigación e insights.',
+        h:'Convertir la investigación en insights en los que el equipo confía.',
+        p:'Entrevistas, journeys, heurísticas y analítica, sintetizados con el equipo en los pocos insights que cambian decisiones.',
+        ai:'La IA agrupa respuestas y muestra patrones; yo contrasto cada tema con los datos.',
+        t:['Entrevistas a usuarios','Journey map','Service blueprint','User persona','Clustering'],
+        u:'Entrevistas, una evaluación heurística y un journey del equipo en 7 plataformas nacionales llevaron a 8 insights transversales para el Ministerio de Salud.' },
+      { n:'Definir', d:'Definición del producto, primera iteración.',
+        h:'Estrategia, roadmaps y métricas que definen qué es “bueno”.',
+        p:'Propuestas de valor, roadmaps priorizados, user stories y métricas de éxito (HEART, CES): el punto angosto donde el equipo acuerda qué construir.',
+        ai:'La IA es mi sparring para escenarios, user stories y criterios de aceptación. Los trade-offs y la decisión final son del equipo.',
+        t:['¿Cómo podríamos…?','Golden circle','Arquitectura de información','Card sorting','Escala Fibonacci','HEART framework'],
+        u:'Una matriz de medición HEART para MiRedSalud, pensada para replicarse en cada funcionalidad del portal.' },
+      { n:'Idear', d:'Explorar, prototipar, iterar.',
+        h:'De la idea a algo que la gente pueda tocar, en días.',
+        p:'Conceptos, flujos y prototipos probados temprano con personas reales, en Figma o directo en código. Aquí la línea vuelve a Definir o a Entender.',
+        ai:'Figma Make y Claude me permiten probar prototipos funcionales y variantes de contenido desde temprano, guiados por un brief de diseño compartido.',
+        t:['Crazy 8s','Idea blossom','Clear idea napkin','User flow','Role play prototype','Pruebas con usuarios'],
+        u:'Validación semanal de wireframes con usuarios reales en ConAgenda; cuatro rondas de pruebas para el Futures Kaleidoscope.' },
+      { n:'Aterrizar', d:'Bajar la idea a un producto escalable.',
+        h:'Aterrizar la idea en un producto que escale.',
+        p:'UX/UI de punta a punta, design systems accesibles (WCAG 2.2), handoff a desarrollo, casos de prueba QA y pruebas de aceptación.',
+        ai:'La IA me ayuda a auditar accesibilidad, redactar casos de prueba QA y escribir documentación de handoff. Reviso cada uno en dispositivos y datos reales.',
+        t:['Perfilar el concepto','Handoff','DoD y DoR','Cálculo de costos','AI testing'],
+        u:'El design system oficial de la Tesorería y su QA/UAT; más de 20 funcionalidades en producción en MiRedSalud.' },
+      { n:'Medir', d:'Medir y escalar el producto.',
+        h:'Medir, aprender y alimentar la siguiente vuelta.',
+        p:'Analítica, encuestas de satisfacción (CSAT, CES) y pruebas post-lanzamiento convierten el uso real en la evidencia de la siguiente vuelta.',
+        ai:'La IA resume feedback abierto, detecta anomalías en dashboards y ayuda a probar funcionalidades con IA en precisión, ética y tono.',
+        t:['HEART framework','SUS','Heatmap','A/B testing','CPA','AI testing'],
+        u:'MiRedSalud: +3.596% de registros en un año, +20% de CES y −15% de abandono de procesos.' }
+    ]
+  };
+  // weights [Organize … Measure]; start = phase index; loop = how many times Ideate looped back and where
+  const TYPES = [
+    { k:'all', w:[1,1,1,1,1,1,1], start:1, loops:[[4,3],[4,2]], en:{l:'Every project', loop:'Ideate loops back when tests ask for it'}, es:{l:'Todo proyecto', loop:'Idear vuelve atrás cuando las pruebas lo piden'} },
+    { k:'diagnose', w:[1,.9,1,.55,.25,.5,.35], start:1, loops:[[4,2]], cas:'case-minsal',
+      en:{l:'Diagnose a system', c:'Ministry of Health', loop:'co-design per platform',
+        n:['Study planned with the Digital Health team; findings shared with every squad','Interviews with the teams behind 7 national platforms','Heuristic evaluation, team journey and service blueprint','8 cross-cutting insights, prioritised by impact and feasibility','Lean Inception-style co-design workshops per platform','A 12-week DesignOps plan, partly implemented','Proposal: basic analytics and baselines before changing anything']},
+      es:{l:'Diagnosticar un sistema', c:'Ministerio de Salud', loop:'co-diseño por plataforma',
+        n:['Estudio planificado con el equipo de Salud Digital; hallazgos compartidos con cada squad','Entrevistas a los equipos detrás de 7 plataformas nacionales','Evaluación heurística, journey del equipo y service blueprint','8 insights transversales, priorizados por impacto y factibilidad','Workshops de co-diseño estilo Lean Inception por plataforma','Un plan DesignOps de 12 semanas, implementado en parte','Propuesta: analítica básica y líneas base antes de cambiar nada']} },
+    { k:'build', w:[1,.45,.35,.7,1,.9,.3], start:1, loops:[[4,3],[4,3],[4,3]], cas:'case-conagenda',
+      en:{l:'Build a new product', c:'ConAgenda', loop:'weekly · tested with users',
+        n:['Roadmap, sprints and deliveries planned with the client','Benchmark of booking tools: Fresha, AgendaPro, Google Calendar, Quinyx','Two sides: public booking for clients, a private portal for businesses','User flow first: 5–6 steps, every edge case mapped','Weekly wireframe validation with real users','UI kit built for Angular 20, plus design QA','Live at conagenda.cl']},
+      es:{l:'Crear un producto nuevo', c:'ConAgenda', loop:'semanal · probado con usuarios',
+        n:['Roadmap, sprints y entregas planificados con el cliente','Benchmark de herramientas de agendamiento: Fresha, AgendaPro, Google Calendar, Quinyx','Dos lados: agendamiento público para clientes y portal privado para negocios','Primero el flujo: 5–6 pasos, con cada caso borde mapeado','Validación semanal de wireframes con usuarios reales','UI kit pensado para Angular 20, más QA de diseño','En línea en conagenda.cl']} },
+    { k:'redesign', w:[1,.45,.8,.6,.9,.8,1], start:6, loops:[[6,2],[4,3]], cas:'case-redsalud',
+      en:{l:'Redesign a live product', c:'MiRedSalud', loop:'release by release',
+        n:['16 months of agile rituals with product and engineering','12 stakeholder interviews and a workshop with 15+ people','17 patient interviews, archetypes and journeys','Prioritised information architecture and user-story map','Iterative releases, each one tested','20+ features shipped to production','HEART matrix · +3,596% registrations, +20% CES']},
+      es:{l:'Rediseñar un producto vivo', c:'MiRedSalud', loop:'release a release',
+        n:['16 meses de rituales ágiles con producto e ingeniería','12 entrevistas a stakeholders y un workshop con más de 15 personas','17 entrevistas a pacientes, arquetipos y journeys','Arquitectura de información priorizada y mapa de historias','Releases iterativos, cada uno probado','Más de 20 funcionalidades en producción','Matriz HEART · +3.596% de registros, +20% de CES']} },
+    { k:'futures', w:[1,1,.75,.45,.95,.6,.5], start:1, loops:[[4,3],[4,2],[4,3],[4,2]], cas:'case-futurium',
+      en:{l:'Explore new futures', c:'Futurium', loop:'×4 · test rounds',
+        n:['Alignment workshops with the Futurium team','Interviews, surveys and cultural probes with visitors','Insights on trust and how people feel about AI','Principle: a game to debate in, not a lecture','4 test rounds, from paper tokens to a sold-out night','Sold-out Open Lab Night: a 3-hour workshop with 30 people; later adapted for the IHK Tech Summit','A 172-page publication of the whole process']},
+      es:{l:'Explorar nuevos futuros', c:'Futurium', loop:'×4 · rondas de prueba',
+        n:['Workshops de alineación con el equipo de Futurium','Entrevistas, encuestas y sondas culturales con visitantes','Insights sobre confianza y cómo se siente la gente frente a la IA','Principio: un juego para debatir, no una clase','4 rondas de prueba, de fichas de papel a una noche con entradas agotadas','Open Lab Night con entradas agotadas: un taller de 3 horas con 30 personas; luego adaptado para el IHK Tech Summit','Una publicación de 172 páginas con todo el proceso']} }
+  ];
+  const UI = {
+    en:{show:'Show the line for', phase:'Phase', of:'of', ai:'AI in this phase', tools:'Sync & Solve tools', use:'Use case', inP:'In this project', start:'START', read:'Read the case', see:'See how the line looked', ln:'The process line: it opens in Discover and Understand, narrows at Define, loops in Ideate and opens again after the product in Landing and Measure. Organize runs underneath every stage.', w:['light','some','strong','full'], product:'Product', scroll:'Swipe to see the whole line'},
+    es:{show:'Ver la línea de', phase:'Fase', of:'de', ai:'IA en esta fase', tools:'Herramientas Sync & Solve', use:'Caso de uso', inP:'En este proyecto', start:'INICIO', read:'Ver el caso', see:'Ver cómo fue la línea', ln:'La línea del proceso: se abre en Descubrir y Entender, se angosta en Definir, da vueltas en Idear y se vuelve a abrir después del producto en Aterrizar y Medir. Organizar acompaña todas las etapas.', w:['poco','algo','mucho','todo'], product:'Producto', scroll:'Desliza para ver la línea completa'}
+  };
+  return { C, SH, PH, TYPES, UI };
+})();
+
+
+{
+const D = window.LN_DATA, NS = 'http://www.w3.org/2000/svg';
+const RM = matchMedia('(prefers-reduced-motion: reduce)');
+const EDGES = [15,56.5,101.3,145,189.9,237.6,281.5,322];
+const CX = EDGES.slice(0, 7).map((e, i) => (e + EDGES[i + 1]) / 2);
+const FR = EDGES.slice(1).map((e, i) => (e - EDGES[i]).toFixed(1) + 'fr').join(' ');
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const S = { lang: 'en', proj: 'all', sel: 0, hover: null };
+const L = () => S.lang, ui = () => D.UI[S.lang], T = k => D.TYPES.find(t => t.k === (k || S.proj));
+
+const TX = {
+  en: {
+    eyebrow: 'Approach', h1: 'One line, <em>shaped</em> by the project.',
+    lead1: 'Design is the visible part. Most of the value is decided earlier: in what we choose to build, for whom, and how we’ll know it worked.',
+    lead2: 'My process is one line, not a checklist. It opens to understand, narrows to decide, loops while we test, and opens again once the product is live. Organizing runs underneath all of it.',
+    mH: 'Seven phases from my Sync & Solve toolbox', mP: 'Each column is a phase: the shapes show how the line opens, narrows and loops. Pick one to see what I do in it, the tools I use, a real project and the role AI plays.', tb: 'Explore the toolbox', tbs: 'See these tools in the toolbox →',
+    swK: '<b>The line changes shape with every project.</b> See it for:',
+    band: 'AI layer · different platforms for what each phase and each project needs: they boost the team and its judgement, they don’t replace them',
+    foot: 'Ideate loops back to Define or Understand when tests ask for it.',
+    tEy: 'Project types', tH: 'Same line, <em>different shapes.</em>', tP: 'It’s always the same method. What adapts is where a project starts, how much each phase weighs and how many times it loops. Here is the line in four of my projects, over the dotted outline of the base line.', prev: 'Previous project', next: 'Next project', base: 'Base line',
+    start: 'Starts in', loops: 'Loops', show: 'See it on the line ↑', read: 'Read the case →',
+    why: { diagnose: 'Most of the time goes into understanding a system nobody sees whole. Little gets built: what comes out is a plan the teams can act on.',
+      build: 'A short discovery, then weekly loops of prototypes tested with users, until the product is live.',
+      redesign: 'It starts by measuring what already exists, and every release goes back to research.',
+      futures: 'A wide discovery with many people, then rounds of play-testing until the idea holds.' },
+    eEy: 'What’s changing', eH: 'How product design works in the AI era', eP: 'What the studies say, and what I take from them into every project.',
+    era: [['91%', 'Faster isn’t the goal: choosing well is.', 'Designers say AI tools help them work faster and better (91%, Figma 2026). The skill now is knowing which tool to use in each phase, and when not to use one.'], ['⇢', 'Shorter steps, not skipped ones.', 'AI compresses the process instead of removing it (NN/g). Research, decisions and testing still happen: they take days instead of weeks.'], ['→', 'Teams have to lead the change, not just adopt it.', 'Technology moves faster than we do. Leadership and change management have to be part of the project, so product, design and engineering can build and prototype together.'], ['!', 'AI is a boost, and it shouldn’t be hidden.', 'I stay transparent at every step: where the information comes from, which tools we used and how. Judgement, research rigour and storytelling matter more, not less (NN/g).']],
+    src: 'Sources: Figma · State of the Designer 2026 · Figma · 2026 AI report · NN/g · AI & UX work study guide · NN/g · The future-proof designer',
+    oEy: 'Impact', oH: 'Outcomes, <em>not</em> outputs.', oP: 'The same method, tested in real projects. Each result comes from a phase of the line.',
+    out: [['3,596%', 'growth in user registrations in one year', 'MiRedSalud', [5, 6]], ['+20%', 'Customer Effort Score on the patient portal', 'MiRedSalud', [6]], ['−15%', 'process abandonment after redesigning how results are shown', 'MiRedSalud', [4, 5]], ['20+', 'features shipped to production', 'MiRedSalud', [5]], ['7', 'national digital health platforms diagnosed', 'Ministry of Health', [2]], ['30', 'people in a sold-out 3-hour workshop at Futurium’s Open Lab Night, after 4 rounds of testing', 'Futurium', [4, 5]]],
+    cEy: 'Let’s work together', cH: 'Does your project need a <em>different</em> line?', cP: 'I join teams as a strategic product designer: to diagnose a system, build something new or redesign what’s already live, with methods and AI tools chosen for what your project needs.', cA: 'Let’s talk →', cB: 'See my work',
+    award: '2nd place · Chile Diseño Awards 2024, Digital Experience Design · MiRedSalud'
+  },
+  es: {
+    eyebrow: 'Enfoque', h1: 'Una línea que toma la <em>forma</em> del proyecto.',
+    lead1: 'El diseño es la parte visible. La mayor parte del valor se decide antes: en qué elegimos construir, para quién y cómo sabremos que funcionó.',
+    lead2: 'Mi proceso es una línea, no una lista de pasos. Se abre para entender, se angosta para decidir, da vueltas mientras probamos y se vuelve a abrir cuando el producto está en uso. Organizar acompaña todo el recorrido.',
+    mH: 'Siete fases de mi toolbox Sync & Solve', mP: 'Cada columna es una fase: las formas muestran cómo la línea se abre, se angosta y da vueltas. Elige una para ver qué hago en ella, las herramientas que uso, un proyecto real y el rol de la IA.', tb: 'Explorar el toolbox', tbs: 'Ver estas herramientas en el toolbox →',
+    swK: '<b>La línea cambia de forma en cada proyecto.</b> Mírala en:',
+    band: 'Capa de IA · distintas plataformas según lo que necesita cada fase y cada proyecto: potencian al equipo y su criterio, no los reemplazan',
+    foot: 'Idear vuelve a Definir o a Entender cuando las pruebas lo piden.',
+    tEy: 'Tipos de proyecto', tH: 'La misma línea, <em>distintas formas.</em>', tP: 'Es siempre el mismo método. Lo que se adapta es dónde empieza el proyecto, cuánto pesa cada fase y cuántas vueltas da. Esta es la línea en cuatro de mis proyectos, sobre el contorno punteado de la línea base.', prev: 'Proyecto anterior', next: 'Proyecto siguiente', base: 'Línea base',
+    start: 'Empieza en', loops: 'Vueltas', show: 'Verla en la línea ↑', read: 'Ver el caso →',
+    why: { diagnose: 'Casi todo el tiempo se va en entender un sistema que nadie ve completo. Se construye poco: lo que sale es un plan que los equipos pueden ejecutar.',
+      build: 'Un descubrimiento corto y luego vueltas semanales de prototipos probados con usuarios, hasta que el producto está en línea.',
+      redesign: 'Empieza midiendo lo que ya existe, y cada release vuelve a la investigación.',
+      futures: 'Un descubrimiento amplio con mucha gente y luego rondas de prueba hasta que la idea se sostiene.' },
+    eEy: 'Qué está cambiando', eH: 'Cómo funciona el diseño de producto en la era de la IA', eP: 'Lo que dicen los estudios y lo que yo saco de ellos para cada proyecto.',
+    era: [['91%', 'La meta no es ir más rápido: es elegir bien.', 'Los diseñadores dicen que las herramientas de IA les ayudan a trabajar más rápido y mejor (91%, Figma 2026). La habilidad ahora es saber qué herramienta usar en cada fase, y cuándo no usar ninguna.'], ['⇢', 'Etapas más cortas, no etapas saltadas.', 'La IA comprime el proceso en vez de eliminarlo (NN/g). La investigación, las decisiones y las pruebas siguen ocurriendo: toman días en vez de semanas.'], ['→', 'Los equipos tienen que liderar el cambio, no solo adoptarlo.', 'La tecnología avanza más rápido que nosotros. El liderazgo y la gestión del cambio tienen que ser parte del proyecto, para que producto, diseño e ingeniería construyan y prototipen juntos.'], ['!', 'La IA es un impulso, y no hay que esconderla.', 'Mantengo la transparencia en cada paso: de dónde viene la información, qué herramientas usamos y cómo. El criterio, el rigor de la investigación y el storytelling importan más, no menos (NN/g).']],
+    src: 'Fuentes: Figma · State of the Designer 2026 · Figma · 2026 AI report · NN/g · AI & UX work study guide · NN/g · The future-proof designer',
+    oEy: 'Impacto', oH: 'Resultados, <em>no</em> entregables.', oP: 'El mismo método, probado en proyectos reales. Cada resultado viene de una fase de la línea.',
+    out: [['3.596%', 'de crecimiento en registros de usuarios en un año', 'MiRedSalud', [5, 6]], ['+20%', 'de Customer Effort Score en el portal de pacientes', 'MiRedSalud', [6]], ['−15%', 'de abandono de procesos tras rediseñar cómo se muestran los resultados', 'MiRedSalud', [4, 5]], ['20+', 'funcionalidades en producción', 'MiRedSalud', [5]], ['7', 'plataformas nacionales de salud digital diagnosticadas', 'Ministerio de Salud', [2]], ['30', 'personas en un taller de 3 horas con entradas agotadas en el Open Lab Night de Futurium, tras 4 rondas de prueba', 'Futurium', [4, 5]]],
+    cEy: 'Trabajemos juntos', cH: '¿Tu proyecto necesita una línea <em>distinta</em>?', cP: 'Me sumo a equipos como diseñadora estratégica de producto: para diagnosticar un sistema, crear algo nuevo o rediseñar lo que ya está en uso, con métodos y herramientas de IA elegidas según lo que necesita tu proyecto.', cA: 'Conversemos →', cB: 'Ver mi trabajo',
+    award: '2.º lugar · Chile Diseño Awards 2024, Diseño de Experiencia Digital · MiRedSalud'
+  }
+};
+const tx = () => TX[S.lang];
+
+/* ---------- loops (shared by the big line and the small multiples) ---------- */
+function loopsSVG(t, big) {
+  return t.loops.map(([a, b], k) => {
+    const x1 = CX[a] + (a === 4 ? -8 : 0), x2 = CX[b], up = k % 2 === 0, lvl = Math.floor(k / 2);
+    const rx = Math.abs(x1 - x2) / 2, ry = 20 + lvl * 7 + (a === 6 ? 10 : 0);
+    const ax = (x1 + x2) / 2, ay = up ? 85 - ry : 85 + ry;
+    return `<path class="ln-arc" style="animation-delay:${k * -.8}s" d="M${x1} 85 A${rx} ${ry} 0 0 ${up ? 0 : 1} ${x2} 85"/><path class="ln-head" d="M${ax + 1.2} ${ay - 1.6} L${ax - 1.6} ${ay} L${ax + 1.2} ${ay + 1.6}"/>`;
+  }).join('') + (big ? '' : '');
+}
+
+/* ---------- the method ---------- */
+const root = $('#ln'), sw = $('.ln-switch'), cols = $('.ln-cols'), bands = $('.ln-bands'), svg = $('.ln-svg'), stage = $('.ln-stage');
+const shapes = [...svg.querySelectorAll('.ln-shape')];
+cols.style.gridTemplateColumns = FR; bands.style.gridTemplateColumns = FR;
+bands.innerHTML = D.C.map(c => `<i style="--c:${c}"></i>`).join('');
+
+function buildLine() {
+  const l = L(), u = ui();
+  sw.innerHTML = `<span class="ln-sw-k">${tx().swK}</span>` + D.TYPES.map(t => `<button type="button" data-k="${t.k}">${t[l].l}</button>`).join('');
+  cols.innerHTML = D.PH[l].map((ph, i) => `<button type="button" class="ln-col" role="tab" id="ln-ph-${i}" aria-controls="ln-detail" style="--c:${D.C[i]}"><span class="ln-st" aria-hidden="true"></span><span class="ln-nm"><svg aria-hidden="true" viewBox="0 0 100 100"><use href="#sh-${D.SH[i]}" fill="${D.C[i]}" stroke="${D.C[i]}"/></svg>${ph.n}</span><span class="ln-ds">${ph.d}</span><span class="ln-wd" aria-hidden="true"></span><span class="ln-wsr sr"></span></button>`).join('');
+  $$('.ln-col', cols).forEach((b, i) => {
+    b.addEventListener('click', () => { S.sel = i; renderLine(); });
+    b.addEventListener('mouseenter', () => { S.hover = i; paint(); });
+    b.addEventListener('mouseleave', () => { S.hover = null; paint(); });
+    b.addEventListener('keydown', e => {
+      let j = null;
+      if (e.key === 'ArrowRight') j = (i + 1) % 7; if (e.key === 'ArrowLeft') j = (i + 6) % 7; if (e.key === 'Home') j = 0; if (e.key === 'End') j = 6;
+      if (j !== null) { e.preventDefault(); S.sel = j; renderLine(); cols.children[j].focus({ preventScroll: true }); reveal(j); }
+    });
+  });
+  svg.querySelector('title').textContent = u.ln;
+  svg.querySelector('.ln-prod-t').textContent = u.product;
+  $('.ln-hint').textContent = u.scroll;
+  renderLine();
+}
+function paint() {
+  const w = T().w;
+  shapes.forEach(g => { const i = +g.dataset.p; let o = .4 + .6 * w[i]; if (S.hover !== null && i !== S.hover) o *= .45; g.style.setProperty('--o', o.toFixed(2)); g.style.setProperty('--s', (.45 + .55 * w[i]).toFixed(3)); });
+  [...bands.children].forEach((b, i) => { b.classList.toggle('on', i === S.sel); b.classList.toggle('hv', i === S.hover && i !== S.sel); });
+}
+function pointer() {
+  const d = $('#ln-detail'), c = cols.children[S.sel]; if (!c) return;
+  const r = c.getBoundingClientRect(), dr = d.getBoundingClientRect();
+  const x = Math.max(28, Math.min(dr.width - 28, r.left + r.width / 2 - dr.left));
+  d.style.setProperty('--px', x + 'px');
+}
+function renderLine() {
+  const l = L(), u = ui(), t = T(), ph = D.PH[l][S.sel];
+  $$('button', sw).forEach(b => b.setAttribute('aria-pressed', String(b.dataset.k === S.proj)));
+  [...cols.children].forEach((b, i) => {
+    b.setAttribute('aria-selected', String(i === S.sel)); b.tabIndex = i === S.sel ? 0 : -1;
+    b.classList.toggle('low', t.w[i] < .4);
+    const lvl = Math.max(1, Math.round(t.w[i] * 4));
+    $('.ln-wd', b).innerHTML = S.proj === 'all' ? '' : [1,2,3,4].map(n => `<i class="${n <= lvl ? 'on' : ''}"></i>`).join('');
+    $('.ln-wsr', b).textContent = S.proj === 'all' ? '' : ' · ' + u.w[lvl - 1];
+    $('.ln-st', b).textContent = i === t.start && S.proj !== 'all' ? u.start : '';
+  });
+  const d = $('#ln-detail'); d.style.setProperty('--dc', D.C[S.sel]); d.setAttribute('aria-labelledby', 'ln-ph-' + S.sel);
+  $('.ln-d-shape').innerHTML = `<use href="#sh-${D.SH[S.sel]}" fill="${D.C[S.sel]}" stroke="${D.C[S.sel]}"/>`;
+  $('.ln-d-k').textContent = `${u.phase} ${S.sel + 1} ${u.of} 7 · ${ph.n}`;
+  $('.ln-d-h').textContent = ph.h; $('.ln-d-p').textContent = ph.p;
+  $('.ln-d-tk').textContent = u.tools; $('.ln-d-tb').textContent = tx().tbs; $('.ln-d-tools').innerHTML = ph.t.map(x => `<span>${x}</span>`).join('');
+  $('.ln-d-uk').textContent = u.use; $('.ln-d-use').textContent = ph.u;
+  $('.ln-d-aik').textContent = u.ai; $('.ln-d-ai p').textContent = ph.ai;
+  const pj = $('.ln-d-proj');
+  if (t[l].n) { pj.hidden = false; $('.ln-d-pk').textContent = `${u.inP} · ${t[l].c}`; $('.ln-d-pn').textContent = t[l].n[S.sel]; const a = $('.ln-d-pa'); a.setAttribute('href', t.cas); a.textContent = u.read + ' →'; }
+  else pj.hidden = true;
+  svg.querySelector('.ln-marks').innerHTML = S.proj === 'all' ? '' : `<circle class="ln-sdot" cx="${CX[t.start]}" cy="85" r="2.2"/>`;
+  svg.querySelector('.ln-loops').innerHTML = loopsSVG(t, true);
+  $('.ln-foot span:last-child').textContent = S.proj === 'all' ? tx().foot : `${l === 'es' ? 'Idear' : 'Ideate'} · ${t[l].loop}. ${tx().foot}`;
+  paint(); pointer();
+}
+function reveal(i) {
+  if (stage.scrollWidth <= stage.clientWidth + 4) return;
+  const c = cols.children[i], r = c.getBoundingClientRect(), s = stage.getBoundingClientRect();
+  stage.scrollBy({ left: r.left + r.width / 2 - (s.left + s.width / 2), behavior: RM.matches ? 'auto' : 'smooth' });
+}
+function setProj(k, scroll) {
+  S.proj = D.TYPES.some(t => t.k === k) ? k : 'all'; renderLine(); renderTypes();
+  reveal(T().start);
+  if (scroll) $('#method-line').scrollIntoView({ behavior: RM.matches ? 'auto' : 'smooth', block: 'start' });
+}
+sw.addEventListener('click', e => { const b = e.target.closest('[data-k]'); if (b) setProj(b.dataset.k); });
+shapes.forEach(g => g.addEventListener('click', () => { S.sel = +g.dataset.p; renderLine(); }));
+stage.addEventListener('scroll', pointer, { passive: true });
+addEventListener('resize', pointer);
+const go = () => { root.classList.add('in'); setTimeout(() => root.classList.add('ready'), 1700); };
+if (RM.matches || !('IntersectionObserver' in window)) go();
+else { const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { go(); io.disconnect(); } }, { threshold: .25 }); io.observe(svg); }
+
+/* ---------- project types: one line that adapts, as a carousel ---------- */
+const TY = D.TYPES.filter(t => t.cas);
+let tyI = 0;
+const shapeHTML = shapes.map(g => g.outerHTML).join('');
+function buildTypes() {
+  const x = tx(), l = L();
+  // the shared line: a ghost of the base line + the same shapes, reshaped per project
+  const ghost = shapeHTML.replace(/class="ln-shape"/g, 'class="ty-ghost"').replace(/class="ln-ring"/g, 'class="ty-ring"').replace(/fill="[^"]*"/g, 'fill="none"');
+  const live = shapeHTML.replace(/class="ln-ring"/g, 'class="ty-ring"');
+  $('#ty-svg').innerHTML = `<title>${D.UI[l].ln}</title><g class="ty-gh">${ghost}</g>${live}<path class="ln-line" d="M15 85H322"/><g class="ty-loops"></g><ellipse cx="236.1" cy="84.7" rx="22" ry="7.6" fill="#141414"/><circle class="ln-sdot ty-dot" cx="${CX[1]}" cy="85" r="2.6"/>`;
+  $('#ty-base').textContent = x.base;
+  $('#ty-track').innerHTML = TY.map((t, i) => `<article class="ty-sl" id="ty-${t.k}" aria-roledescription="slide" aria-label="${i + 1} / ${TY.length} · ${t[l].l}">
+    <h3>${t[l].l}</h3>
+    <p>${x.why[t.k]}</p>
+    <div class="ty-meta"><span>${x.start} <b>${D.PH[l][t.start].n}</b></span><span><span class="ast">*</span> ${x.loops}: <b>${t[l].loop}</b></span></div>
+    <div class="ty-act"><button type="button" data-show="${t.k}">${x.show}</button><a href="${t.cas}">${x.read}</a></div></article>`).join('');
+  $('#ty-prev').setAttribute('aria-label', x.prev); $('#ty-next').setAttribute('aria-label', x.next);
+  $('#ty-tabs').innerHTML = TY.map((t, i) => `<button type="button" data-ty="${i}">${t[l].c}</button>`).join('');
+  paintTypes();
+}
+function paintTypes() {
+  const t = TY[tyI], l = L();
+  $$('#ty-svg > .ln-shape').forEach(g => { const p = +g.dataset.p; g.style.setProperty('--s', (.45 + .55 * t.w[p]).toFixed(3)); g.style.setProperty('--o', (.4 + .6 * t.w[p]).toFixed(2)); });
+  $('#ty-svg .ty-loops').innerHTML = loopsSVG(t);
+  $('#ty-svg .ty-dot').setAttribute('cx', CX[t.start]);
+  $('#ty-w').innerHTML = D.PH[l].map((ph, i) => `<span style="--c:${D.C[i]};--w:${Math.round(t.w[i] * 100)}%"><i></i>${ph.n}</span>`).join('');
+  $('#ty-count').textContent = `${tyI + 1} / ${TY.length}`;
+  $$('#ty-tabs button').forEach((b, i) => b.setAttribute('aria-pressed', String(i === tyI)));
+  $('#ty-prev').disabled = tyI === 0; $('#ty-next').disabled = tyI === TY.length - 1;
+}
+const track = () => $('#ty-track');
+function goTy(i, smooth = true) {
+  tyI = Math.max(0, Math.min(TY.length - 1, i)); paintTypes();
+  track().scrollTo({ left: tyI * track().clientWidth, behavior: smooth && !RM.matches ? 'smooth' : 'auto' });
+}
+$('#ty-prev').addEventListener('click', () => goTy(tyI - 1));
+$('#ty-next').addEventListener('click', () => goTy(tyI + 1));
+$('#types-sec').addEventListener('keydown', e => { if (e.target.closest('input,textarea')) return; if (e.key === 'ArrowRight' && e.target.closest('.ty-car')) { e.preventDefault(); goTy(tyI + 1); } if (e.key === 'ArrowLeft' && e.target.closest('.ty-car')) { e.preventDefault(); goTy(tyI - 1); } });
+document.addEventListener('click', e => { const b = e.target.closest('[data-ty]'); if (b) goTy(+b.dataset.ty); });
+let tyT; $('#ty-track').addEventListener('scroll', () => { clearTimeout(tyT); tyT = setTimeout(() => { const tr = track(); if (!tr.clientWidth) return; const i = Math.max(0, Math.min(TY.length - 1, Math.round(tr.scrollLeft / tr.clientWidth))); if (i !== tyI) { tyI = i; paintTypes(); } }, 80); }, { passive: true });
+function renderTypes() { $$('[data-show]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.show === S.proj))); }
+document.addEventListener('click', e => { const b = e.target.closest('[data-show]'); if (b) setProj(b.dataset.show, true); });
+
+/* ---------- AI era + outcomes ---------- */
+function renderStatic() {
+  const x = tx();
+  $$('[data-at]').forEach(n => n.innerHTML = x[n.dataset.at]);
+  $('#era-list').innerHTML = x.era.map(([b, h, p]) => `<li><b>${b}</b><span><strong>${h}</strong>${p}</span></li>`).join('') + `<li class="src">${x.src}</li>`;
+  $('#out').innerHTML = x.out.map(([b, p, c, ph]) => `<div class="o"><b>${b}</b><p>${p}</p><small><span>${c}</span>${ph.map(i => `<span style="--c:${D.C[i]}"><i></i>${D.PH[S.lang][i].n}</span>`).join('')}</small></div>`).join('');
+}
+
+function setLang(l) {
+  S.lang = l;
+  renderStatic(); buildLine(); buildTypes(); renderTypes();
+}
+// the site's ES/EN button drives this section; re-measure the detail pointer when the view becomes visible
+window.__apLang = l => setLang(l === 'es' ? 'es' : 'en');
+window.__apShown = () => requestAnimationFrame(pointer);
+setLang('en');
+}
+
+
+</script>
 <script>(() => {
   const ES = {
     "skip":"Saltar al contenido","menu":"Menú",
@@ -2909,6 +3412,7 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
   Object.assign(ES,{"mc.bah":"Teleinformes, antes y después","mc.bap":"De una lista genérica de exámenes a un espacio de trabajo organizado por estado, donde el tiempo transcurrido, el establecimiento y el profesional asignado se ven de un vistazo.","ba.b":"Antes","ba.a":"Después","mc.bac":"Desliza para comparar. Todos los datos de pacientes son ficticios."});
   Object.assign(ES,{"rs.q":"“Gracias al portal de pacientes que desarrollamos con 2Brains, hemos logrado que el 55% de nuestros pacientes revisen sus resultados médicos a través del portal y ahorrar alrededor de 5 millones de dólares por año”","rs.qr":"Gerente de Servicios Digitales al Paciente, RedSalud CChC"});
   Object.assign(ES,{"ar.lead2": "Artefactos de investigación y publicaciones de mis proyectos. Estoy preparando textos sobre diseño estratégico, futuros e IA.", "ar.f0": "Todo · 3", "ar.f1": "Artefactos de investigación · 1", "ar.f2": "Publicaciones · 2", "ar.f3": "Artículos · pronto", "ar.ft": "Nuevo · Artefacto de investigación · 2026", "ar.fh": "Cómo Berlín se relaciona con la IA, <em>en un póster</em>", "ar.fp": "El entregable de investigación y síntesis para Futurium: más de 100 conversaciones convertidas en una infografía A1, que hoy está en las oficinas de Futurium.", "ar.fm": "71 encuestas · 20 entrevistas · 10 expertos · 8 frameworks", "ar.fc": "Explorar la infografía →", "ar.p1k2": "Publicación · 172 páginas", "ar.p1s": "Todo el proceso detrás del juego, desde la investigación hasta el Open Lab Night.", "ar.flip": "Hojear →", "ar.p2k2": "Publicación · 60 páginas · 2021", "ar.p2s": "Normas gráficas, infraestructura y señalética para un santuario de la naturaleza.", "ar.back": "← Todos los artículos y publicaciones", "oi.ai1t": "Alfabetización en IA", "oi.ai1h": "Usar IA no es entenderla", "oi.ai1p": "La mayoría no sabe explicar cómo funciona la IA, por mucho que la use, y muchos subestiman sus implicancias.", "oi.see": "Verlo en el póster →", "oi.ai2t": "Confianza", "oi.ai2h": "La confianza no sigue al uso", "oi.ai2p": "No hay relación entre cuánto se confía en la IA y cuánto se usa. Lo habitual es una dependencia desconfiada.", "oi.ai3t": "Curiosidad", "oi.ai3h": "Una brecha de curiosidad", "oi.ai3p": "Sea cual sea su opinión, la mayoría no quiere saber más sobre IA, por ansiedad o por aburrimiento.", "oi.ai4t": "Percepción", "oi.ai4h": "La formación no decide", "oi.ai4p": "Creativa, técnica, académica o corporativa: la formación no predijo la percepción. Conocer las implicancias, sí.", "oi.ai5t": "Consentimiento", "oi.ai5h": "La ilusión de elegir", "oi.ai5p": "La gente siente que su consentimiento se ignora. Salirse parece imposible y la presión por adoptar IA sigue creciendo.", "oi.ai6t": "Futuros", "oi.ai6h": "Los futuros malos se sienten más cerca", "oi.ai6p": "Los escenarios negativos se esperan en 5 a 10 años; los positivos parecen utopías a más de 20 años.", "oi.w1h": "Una imagen compartida del visitante", "oi.w1p": "Personas como Emma, la profesora crítica, y Marc, el adoptante entusiasta, le dieron al equipo de Futurium un lenguaje común sobre quién entra al museo y por qué.", "oi.w2h": "Evidencia que dio forma al juego", "oi.w2p": "La mayoría no quiere aprender más sobre IA, por ansiedad o aburrimiento, y la confianza no sigue al uso. Por eso la experiencia tenía que ser un juego, no una charla.", "oi.w3h": "De los miedos de hoy a los futuros", "oi.w3p": "Las predicciones de los participantes a 5, 10 y 20 años se convirtieron en un cono de futuros: la materia prima de los escenarios del Open Lab Night.", "oi.w4h": "Sigue en uso, en la pared", "oi.w4p": "Impreso en A1, el póster cuelga en las oficinas de Futurium como referencia para planificar programas y Open Lab Nights.", "oi.k": "Síntesis de investigación · Futurium × SRH Berlin · 2026", "oi.t": "Cómo Berlín se relaciona con la IA, <em>en un solo póster</em>.", "oi.l": "Esta infografía A1 fue el entregable de nuestra fase de investigación y síntesis para Futurium. Condensa más de 100 conversaciones sobre alfabetización en IA, confianza y futuro en una sola imagen, y hoy está colgada en las oficinas de Futurium, donde el equipo la usa para entender a quienes visitan el museo y sus Open Lab Nights.", "oi.zb": "Ampliar", "oi.cap": "“Either we’re good or we’re f***ed”: póster A1, 841 × 594 mm. Haz clic para explorarlo en pantalla completa, capítulo por capítulo, o lee los insights clave más abajo.", "oi.l1": "Lo que encontramos", "oi.ih": "Insights rápidos <em>en un minuto</em>", "oi.hk": "La oportunidad que llevamos al juego", "oi.hp": "¿Cómo podríamos abordar las preocupaciones de las personas sobre la IA con conversaciones abiertas, para que se sientan vistas y escuchadas y puedan usarla de forma más consciente?", "oi.s1": "cree que la IA es útil, pero que debe gestionarse con cuidado", "oi.s2": "no confía en que la IA tome decisiones que afecten a personas", "oi.s3": "teme cómo la IA puede afectar su trabajo o estudios", "oi.l2": "Por qué importó", "oi.wh": "Por qué esta síntesis <em>importó</em>", "oi.l3": "Cómo llegamos ahí", "oi.mh": "La base", "oi.m1": "respuestas a la encuesta", "oi.m2": "entrevistas 1:1 en profundidad", "oi.m3": "entrevistas a expertos", "oi.m4": "observaciones AEIOU y sondas culturales", "oi.m5": "frameworks de síntesis", "oi.ck": "Equipo y créditos", "oi.cp": "Valentina Álvarez, Sahana Elango, Sofía Guevara, Rasmus Volden · M.A. Strategic Design, SRH Berlin University of Applied Sciences · Prof. Androschin, Prof. Leihener · Partner del proyecto: Futurium", "oi.cc": "Ver el caso Futurium →", "oi.close": "✕ Cerrar", "oi.fit": "Ajustar", "oi.hint": "Desplázate o arrastra para moverte · elige un capítulo para saltar a él"});
+  Object.assign(ES,{"tp.0t": "Organizar", "tp.0s": "Estrategia en cada etapa", "tp.1t": "Descubrir", "tp.1s": "Problema e hipótesis", "tp.2t": "Entender", "tp.2s": "Investigación e insights", "tp.3t": "Definir", "tp.3s": "Estrategia, roadmap, métricas", "tp.4t": "Idear", "tp.4s": "Explorar, prototipar, iterar", "tp.5t": "Aterrizar", "tp.5s": "Sistemas, handoff, lanzamiento", "tp.6t": "Medir", "tp.6s": "Datos, feedback, aprendizaje"});
   const TITLES = {home:'', work:'Work', 'case-minsal':'Ministry of Health case', 'case-tgr':'National Treasury case', 'case-redsalud':'MiRedSalud case', 'case-futurium':'Futurium case', 'case-conagenda':'ConAgenda case', 'case-cerropoqui':'Cerro Poqui case', approach:'Approach', artefacts:'Artefacts', articles:'Articles', 'articles-futurium':'Futurium research infographic', 'articles-kaleidoscope':'Futures Kaleidoscope publication', 'articles-cerropoqui':'Cerro Poqui publication', about:'About', contact:'Contact'};
   const nodes=[...document.querySelectorAll('[data-i18n]')];
   const EN={}; nodes.forEach(n=>{ if(!(n.dataset.i18n in EN)) EN[n.dataset.i18n]=n.innerHTML });
@@ -2920,6 +3424,7 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
     btn.textContent=l==='es'?'EN':'ES';
     btn.setAttribute('aria-label',l==='es'?'Switch to English':'Cambiar a español');
     try{localStorage.setItem('lang',l)}catch(e){}
+    if(window.__apLang) window.__apLang(l);
   }
   let cur='en'; try{cur=localStorage.getItem('lang')||'en'}catch(e){}
   if(cur==='es') setLang('es');
@@ -2947,6 +3452,7 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
     if(focus){const h=document.querySelector('.view.active h1');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}}
     animateBars();
     if(window.__splitActive) setTimeout(window.__splitActive,0);
+    if(name==='approach'&&window.__apShown) window.__apShown();
   }
   function currentView(){
     const h=location.hash.slice(1);
@@ -2991,7 +3497,7 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
   }));
 
   // tabs
-  const tabs=[...document.querySelectorAll('[role=tab]')];
+  const tabs=[...document.querySelectorAll('.flow-nodes [role=tab]')];
   function select(t){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on})}
   tabs.forEach((t,i)=>{t.addEventListener('click',()=>{select(t);if(matchMedia('(max-width:820px)').matches){const pn=document.getElementById(t.getAttribute('aria-controls'));pn&&pn.scrollIntoView({behavior:'smooth',block:'start'})}});t.addEventListener('keydown',e=>{
     let j=null;if(e.key==='ArrowRight'||e.key==='ArrowDown')j=(i+1)%tabs.length;if(e.key==='ArrowLeft'||e.key==='ArrowUp')j=(i-1+tabs.length)%tabs.length;
