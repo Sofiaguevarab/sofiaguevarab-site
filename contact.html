@@ -1244,6 +1244,13 @@ footer a{color:var(--bg)}
 .bcar-dots i{width:9px;height:9px;border-radius:50%;background:#CBC3B2;cursor:pointer;transition:background .25s,transform .25s}
 .bcar-dots i.on{background:var(--ink);transform:scale(1.25)}
 .bcar-n{margin-left:auto;font:500 13px var(--mono);color:var(--muted)}
+.wsgal{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;margin:22px 0 8px;align-items:start}
+.wsgal .figure{margin-top:0}
+.fu-ctx{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center;margin-top:18px}
+.fu-ctx .figure{margin-top:0}
+.fu-ctx .figure img{aspect-ratio:4/5;object-fit:cover;width:100%;display:block}
+.kal-night{margin-bottom:46px}
+@media (max-width:760px){.wsgal,.fu-ctx{grid-template-columns:1fr}}
 /* ===== mobile QA fixes ===== */
 .w{max-width:100%}
 .tb-facts b{flex:none;min-width:76px}
@@ -1422,7 +1429,7 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
       <a class="card reveal" href="case-redsalud" data-cat="product strategy">
         <div class="media"><img src="assets/img/redsalud.webp" alt="MiRedSalud patient portal on mobile and desktop" loading="lazy"><span class="year">2024–25</span>
           <div class="tags"><span data-i18n="tag.health">Healthcare</span><span data-i18n="tag.ia">Information architecture</span><span data-i18n="tag.metrics">Metrics</span></div></div>
-        <div class="card-body"><div><h3 data-i18n="w1.title">MiRedSalud: designing and redesigning a patient portal that grew registrations 3,596% in one year</h3>
+        <div class="card-body"><div><h3 data-i18n="w1.title">MiRedSalud: designing and redesigning a patient portal that reached 1.6 million registered patients</h3>
           <p class="meta" data-i18n="w1.meta">RedSalud via 2Brains · Product Design Consultant · Research, IA, UX/UI, testing</p>
           <span class="metric" data-i18n="w1.metric">2nd place · Chile Diseño Awards 2024</span></div><span class="arrow" aria-hidden="true">→</span></div>
       </a>
@@ -1528,7 +1535,7 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
       <a class="card reveal" href="case-redsalud" data-cat="product strategy">
         <div class="media"><img src="assets/img/redsalud.webp" alt="MiRedSalud patient portal on mobile and desktop" loading="lazy"><span class="year">2024–25</span>
           <div class="tags"><span data-i18n="tag.health">Healthcare</span><span data-i18n="tag.ia">Information architecture</span><span data-i18n="tag.metrics">Metrics</span></div></div>
-        <div class="card-body"><div><h3 data-i18n="w1.title">MiRedSalud: designing and redesigning a patient portal that grew registrations 3,596% in one year</h3>
+        <div class="card-body"><div><h3 data-i18n="w1.title">MiRedSalud: designing and redesigning a patient portal that reached 1.6 million registered patients</h3>
           <p class="meta" data-i18n="w1.meta">RedSalud via 2Brains · Product Design Consultant · Research, IA, UX/UI, testing</p>
           <span class="metric" data-i18n="w1.metric">2nd place · Chile Diseño Awards 2024</span></div><span class="arrow" aria-hidden="true">→</span></div>
       </a>
@@ -1745,6 +1752,10 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
     <h2 id="cs6"><span>07</span><span data-i18n="mc.s6b">Co-design</span></h2>
     <div class="cs-body reveal">
       <p class="big" data-i18n="mc.cd0">Strategy only works if teams own it. So far I have facilitated Lean Inception-style workshops for Telecomité (vision, scope, objectives, archetypes, user journey and features) and validate the results with stakeholders and users. The plan is to bring these methods to the other platform teams.</p>
+      <div class="wsgal">
+        <figure class="figure"><img src="assets/img/mc-ws1.webp" alt="Co-design workshop for Telecomité on Miro: what the platform is, isn’t, does and doesn’t do" loading="lazy"><figcaption data-i18n="mc.wsf1">Co-design workshop with the Telecomité team on Miro: what the platform is and isn’t, does and doesn’t do.</figcaption></figure>
+        <figure class="figure"><img src="assets/img/mc-ws2.webp" alt="Mapping the sections the Telecomité platform needs, with the oncology committee team" loading="lazy"><figcaption data-i18n="mc.wsf2">Mapping the sections the platform needs, with the oncology committee and the Digital Health team.</figcaption></figure>
+      </div>
       <div class="ws">
         <div class="ws-card">
           <h4 data-i18n="mc.ws1">Prioritisation workshop · Telecomité</h4>
@@ -1957,8 +1968,8 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
   <div class="wrap">
     <a class="crumb" href="work">← <span data-i18n="case.back">All work</span></a>
     <p class="eyebrow" data-i18n="rs.eyebrow">Client project · RedSalud via 2Brains · 2022–2025 · Live</p>
-    <h1 data-i18n="rs.title" id="rs-h">MiRedSalud: one portal for exams, appointments and family care, with <em>+3,596% registrations</em> in a year.</h1>
-    <p class="lead" data-i18n="rs.lead">As Product Design Consultant at 2Brains, I was part of the team that designed MiRedSalud from its first release and later redesigned it as a live product: research, UX/UI, usability testing and data analysis to bring patients’ medical information into one accessible, secure portal.</p>
+    <h1 data-i18n="rs.title" id="rs-h">MiRedSalud: one portal for exams, appointments and family care, with <em>1.6 million patients</em> registered.</h1>
+    <p class="lead" data-i18n="rs.lead">As Product Design Consultant at 2Brains, I was part of the team that designed MiRedSalud from its first release and later redesigned it as a live product: research, UX/UI, usability testing and data analysis to bring patients’ medical information into one accessible, secure portal. Registrations grew 3,596% in a year, and when I left the project the portal had 1.6 million registered patients.</p>
   </div>
 </section><div class="wrap"><div class="case-hero reveal" style="background:#fff"><img src="assets/img/redsalud.webp" alt="MiRedSalud patient portal on mobile and desktop"></div><div class="case-meta reveal"><div><h4 data-i18n="rs.mh0">Role</h4><p data-i18n="rs.mv0">Product Design Consultant (2Brains)</p></div><div><h4 data-i18n="rs.mh1">Client</h4><p data-i18n="rs.mv1">RedSalud · private healthcare network, Chile</p></div><div><h4 data-i18n="rs.mh2">Timeline</h4><p data-i18n="rs.mv2">Oct 2022 – Jul 2023 · Jan 2024 – Apr 2025</p></div><div><h4 data-i18n="rs.mh3">Recognition</h4><p data-i18n="rs.mv3">2nd place · Chile Diseño Awards 2024, digital experience design</p></div></div><div class="depth reveal"><div><b>2+</b><p data-i18n="rs.dp0">years on the product across two stages: Oct 2022 – Jul 2023 and Jan 2024 – Apr 2025</p></div><div><b>20+</b><p data-i18n="rs.dp1">features designed and shipped to production</p></div><div><b>80%</b><p data-i18n="rs.dp2">of the features offered in the national market, 30% more than competitors</p></div><div><b>2nd</b><p data-i18n="rs.dp3">place · Chile Diseño Awards 2024, Digital Products</p></div></div>
 <section class="cs cs-grid" aria-labelledby="rss1">
@@ -2013,13 +2024,13 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
     <h1 data-i18n="fu.title" id="fu-h">The Futures Kaleidoscope: a game that makes <em>AI futures tangible</em>.</h1>
     <p class="lead" data-i18n="fu.lead">In the M.A. Strategic Design at SRH Berlin, our team researched how people relate to AI and the future and co-created a game for Futurium. We delivered it successfully in July 2026 as a three-hour workshop at the museum’s sold-out Open Lab Night, and then iterated it for the IHK Tech Summit to show our work.</p>
   </div>
-</section><div class="wrap"><div class="case-hero reveal" style="background:#F4F3FB"><img src="assets/img/futurium.webp" alt="The Futures Kaleidoscope: how can we make our future with AI more tangible?"></div><div class="case-meta reveal"><div><h4 data-i18n="fu.mh0">Role</h4><p data-i18n="fu.mv0">Project manager, strategic designer, game designer &amp; facilitator</p></div><div><h4 data-i18n="fu.mh1">Context</h4><p data-i18n="fu.mv1">Academic project with Futurium, Berlin’s museum of the future · team of three (Sofía Guevara, Anshu Kumari, Felipe Medina)</p></div><div><h4 data-i18n="fu.mh2">Timeline</h4><p data-i18n="fu.mv2">Oct 2025 – Jul 2026 · then an iteration for the IHK Tech Summit</p></div><div><h4 data-i18n="fu.mh3">Shown at</h4><p data-i18n="fu.mv3">Futurium Open Lab Night “AI in Love and Life” · IHK Tech Summit</p></div></div><section class="cs cs-grid" aria-labelledby="fus1">
+</section><div class="wrap"><div class="case-hero reveal" style="background:#2b2b2b"><img src="assets/img/fu-hero-facilitation.webp" alt="Sofía Guevara facilitating the Futures Kaleidoscope at Futurium’s Open Lab Night, presenting the agenda of the night"></div><div class="case-meta reveal"><div><h4 data-i18n="fu.mh0">Role</h4><p data-i18n="fu.mv0">Project manager, strategic designer, game designer &amp; facilitator</p></div><div><h4 data-i18n="fu.mh1">Context</h4><p data-i18n="fu.mv1">Academic project with Futurium, Berlin’s museum of the future · team of three (Sofía Guevara, Anshu Kumari, Felipe Medina)</p></div><div><h4 data-i18n="fu.mh2">Timeline</h4><p data-i18n="fu.mv2">Oct 2025 – Jul 2026 · then an iteration for the IHK Tech Summit</p></div><div><h4 data-i18n="fu.mh3">Shown at</h4><p data-i18n="fu.mv3">Futurium Open Lab Night “AI in Love and Life” · IHK Tech Summit</p></div></div><section class="cs cs-grid" aria-labelledby="fus1">
     <h2 id="fus1"><span>01</span><span data-i18n="fu.st1">My role</span></h2>
     <div class="cs-body reveal"><ul class="role-list"><li data-i18n="fu.r5">Project manager of our team of three: I facilitated our meetings, kept the schedule, gave feedback, delegated tasks and kept the work aligned with Futurium’s goals.</li><li data-i18n="fu.r0">Conducted interviews on people’s perceptions of AI, trust and the future as part of the research team.</li><li data-i18n="fu.r1">Did speculative research on AI ethics and emerging technologies to frame the scenarios.</li>
 <li data-i18n="fu.r4">Team role: “The Strategist &amp; Navigator”, bridging complex problem-solving with clear, functional experiences aligned with partner goals.</li><li data-i18n="fu.r2">Co-designed the game mechanics, materials and formats for different visit lengths.</li><li data-i18n="fu.r3">Facilitated alignment workshops with institutional stakeholders and shaped a strategic roadmap from iterative testing loops.</li></ul></div>
   </section><section class="cs cs-grid" aria-labelledby="fus2">
     <h2 id="fus2"><span>02</span><span data-i18n="fu.st2">Challenge</span></h2>
-    <div class="cs-body reveal"><p class="big" data-i18n="fu.c0">How can we make our future with AI more tangible?</p><p data-i18n="fu.cx">Futurium is Berlin’s House of Futures: a museum, lab and forum about the future, located in the government district and backed by the German federal government, the country’s leading science organisations and foundations. It is one of the city’s landmark museums, with free entry and exhibitions on how we want to live tomorrow.</p><p data-i18n="fu.c1">Futurium positions itself as a neutral space for exploration, not answers. The challenge was to invite visitors of all ages to form their own opinion about AI, and to make that reflection active, social and fun.</p></div>
+    <div class="cs-body reveal"><p class="big" data-i18n="fu.c0">How can we make our future with AI more tangible?</p><div class="fu-ctx"><p data-i18n="fu.cx">Futurium is Berlin’s House of Futures: a museum, lab and forum about the future, located in the government district and backed by the German federal government, the country’s leading science organisations and foundations. It is one of the city’s landmark museums, with free entry and exhibitions on how we want to live tomorrow.</p><figure class="figure"><img src="assets/img/fu-building.webp" alt="The Futurium building in Berlin, seen from the north entrance" loading="lazy"><figcaption data-i18n="fu.cxf">Futurium, Berlin. Photo taken by our team during the course.</figcaption></figure></div><p data-i18n="fu.c1">Futurium positions itself as a neutral space for exploration, not answers. The challenge was to invite visitors of all ages to form their own opinion about AI, and to make that reflection active, social and fun.</p></div>
   </section><section class="cs cs-grid" aria-labelledby="fus3">
     <h2 id="fus3"><span>03</span><span data-i18n="fu.st3">Research</span></h2>
     <div class="cs-body reveal"><p class="big" data-i18n="fu.rb">We reached 150+ people across five decades of ages, layering methods to understand both the museum and how people feel about AI.</p><div class="insights"><span data-i18n="fum.c0">Desk research</span><span data-i18n="fum.c1">Immersion &amp; observation</span><span data-i18n="fum.c2">In-depth interviews</span><span data-i18n="fum.c3">Cultural probes</span><span data-i18n="fum.c4">Surveys</span><span data-i18n="fum.c5">Expert &amp; staff conversations</span></div><div class="findings" style="margin-top:16px"><div class="finding"><span class="k" data-i18n="fu.fk0">Museum</span><h4 data-i18n="fu.fh0">Interaction draws people in</h4><p data-i18n="fu.fp0">Interactive exhibits gathered small groups of 2–4, static ones 1–2. Children looked for anything they could touch; average time per exhibit was 5–15 minutes.</p></div><div class="finding"><span class="k" data-i18n="fu.fk1">Visitors</span><h4 data-i18n="fu.fh1">Opinions, but no space to reflect</h4><p data-i18n="fu.fp1">People wanted to propose solutions and critique the artefacts, but there was little room for active reflection. Few were familiar with museums about the future.</p></div><div class="finding"><span class="k" data-i18n="fu.fk2">AI perceptions</span><h4 data-i18n="fu.fh2">Familiarity lowers fear</h4><p data-i18n="fu.fp2">Adults were more sceptical than younger visitors. Interviewees saw AI as a tool, questioned its trustworthiness and privacy, and worried about creative work.</p></div></div><div class="callout"><b>✦</b><p data-i18n="fu.prin">Design principle: storytelling at the core, within Futurium’s ethos of open exploration: a game, not a lecture.</p></div></div>
@@ -2350,11 +2361,6 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
       <div class="kdeck" aria-label="Game cards"><div class="kcard" style="--x:-180px;--r:-12deg"><img src="assets/img/fk-1.webp" alt="Game cover" loading="lazy"></div><div class="kcard" style="--x:-120px;--r:-8deg"><img src="assets/img/fk-4.webp" alt="The 4 phases of a round" loading="lazy"></div><div class="kcard" style="--x:-60px;--r:-4deg"><img src="assets/img/fk-6.webp" alt="Voting rules" loading="lazy"></div><div class="kcard" style="--x:0px;--r:0deg"><img src="assets/img/fk-18.webp" alt="Reflection card: positive outcome" loading="lazy"></div><div class="kcard" style="--x:60px;--r:4deg"><img src="assets/img/fk-34.webp" alt="Secret mission card" loading="lazy"></div><div class="kcard" style="--x:120px;--r:8deg"><img src="assets/img/fk-54.webp" alt="Wild card" loading="lazy"></div><div class="kcard" style="--x:180px;--r:12deg"><img src="assets/img/fk-53.webp" alt="Wild card cover" loading="lazy"></div></div>
     </div>
 
-    <div class="kal-night reveal">
-      <div class="kn-head"><p class="eyebrow" data-i18n="kx.nk">Played live</p><h3 class="h3s" data-i18n="kx.nh">A sold-out Open Lab Night at Futurium</h3><p class="kal-p" data-i18n="kx.np">We ran the Futures Kaleidoscope as a three-hour workshop at Futurium’s Open Lab Night “AI in Love and Life”. It went really well: lively debates, a full room and people asking to keep playing.</p></div>
-      <div class="olgal"><figure class="olph olph1"><img src="assets/img/cm-fu2.webp" alt="Participants debating the “Doctor.exe” scenario: should AI be integrated directly into the human body?" loading="lazy"><figcaption data-i18n="ol.p1">Participants debating the “Doctor.exe” scenario: should AI be integrated directly into the human body?</figcaption></figure><figure class="olph olph2"><img src="assets/img/cm-fu3.webp" alt="Walking the room through the agenda of the night." loading="lazy"><figcaption data-i18n="ol.p2">Walking the room through the agenda of the night.</figcaption></figure><figure class="olph olph3"><img src="assets/img/cm-fu1.webp" alt="Scenario cards, voting chips and secret missions on the table." loading="lazy"><figcaption data-i18n="ol.p3">Scenario cards, voting chips and secret missions on the table.</figcaption></figure><figure class="olph olph4"><img src="assets/img/cm-fu4.webp" alt="Closing round: “What is one of the things that challenged you today?”" loading="lazy"><figcaption data-i18n="ol.p4">Closing round: “What is one of the things that challenged you today?”</figcaption></figure></div>
-    </div>
-
     <div class="kal-why reveal">
       <h3 class="h3s" data-i18n="kx.wh">Why a game?</h3>
       <div class="kstats">
@@ -2384,6 +2390,11 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
         <li><span data-i18n="kx.l4">Human creativity, not synthetic: participants left with handmade postcards as a keepsake.</span></li>
       </ul>
     </div>
+    <div class="kal-night reveal">
+      <div class="kn-head"><p class="eyebrow" data-i18n="kx.nk">Played live</p><h3 class="h3s" data-i18n="kx.nh">A sold-out Open Lab Night at Futurium</h3><p class="kal-p" data-i18n="kx.np">We ran the Futures Kaleidoscope as a three-hour workshop at Futurium’s Open Lab Night “AI in Love and Life”. It went really well: lively debates, a full room and people asking to keep playing.</p></div>
+      <div class="olgal"><figure class="olph olph1"><img src="assets/img/cm-fu2.webp" alt="Participants debating the “Doctor.exe” scenario: should AI be integrated directly into the human body?" loading="lazy"><figcaption data-i18n="ol.p1">Participants debating the “Doctor.exe” scenario: should AI be integrated directly into the human body?</figcaption></figure><figure class="olph olph2"><img src="assets/img/cm-fu3.webp" alt="Walking the room through the agenda of the night." loading="lazy"><figcaption data-i18n="ol.p2">Walking the room through the agenda of the night.</figcaption></figure><figure class="olph olph3"><img src="assets/img/cm-fu1.webp" alt="Scenario cards, voting chips and secret missions on the table." loading="lazy"><figcaption data-i18n="ol.p3">Scenario cards, voting chips and secret missions on the table.</figcaption></figure><figure class="olph olph4"><img src="assets/img/cm-fu4.webp" alt="Closing round: “What is one of the things that challenged you today?”" loading="lazy"><figcaption data-i18n="ol.p4">Closing round: “What is one of the things that challenged you today?”</figcaption></figure></div>
+    </div>
+
     <div class="kal-scale reveal">
       <div class="ks-copy">
         <p class="eyebrow" data-i18n="kx.sk">Scalability</p>
@@ -3027,7 +3038,7 @@ setLang('en');
     "f.all":"Todos","f.strategy":"Estrategia e investigación","f.product":"Diseño de producto","f.futures":"Co-diseño y futuros","f.spatial":"Espacial e industrial",
     "soonc":"Caso próximamente",
     "tag.health":"Salud","tag.ia":"Arquitectura de información","tag.metrics":"Métricas","tag.public":"Sector público","tag.research":"UX research","tag.ds":"Design system","tag.data":"Visualización de datos","tag.futures":"Futuros","tag.ws":"Workshops","tag.roadmap":"Roadmap","tag.spatial":"Diseño espacial","tag.industrial":"Diseño industrial",
-    "w1.title":"MiRedSalud: diseño y rediseño de un portal de pacientes que aumentó los registros en 3.596 % en un año",
+    "w1.title":"MiRedSalud: diseño y rediseño de un portal que llegó a 1,6 millones de pacientes registrados",
     "w1.meta":"RedSalud vía 2Brains · Product Design Consultant · Investigación, AI, UX/UI, testing","w1.metric":"2.º lugar · Premios Chile Diseño 2024",
     "w2.title":"Ministerio de Salud: por qué no se adoptaban las plataformas de salud digital y el plan para resolverlo",
     "w2.meta":"Diseñadora de producto y estratégica · Equipo de Salud Digital · 7 plataformas, 8 entrevistas, evaluación heurística","w2.metric":"Nuevo caso de estudio",
@@ -3154,8 +3165,8 @@ setLang('en');
     "tc.stl":"Estado","tc.stp":"El diseño, la documentación y el handoff se completaron, pero el portal nunca llegó a producción por problemas técnicos en el equipo de desarrollo.",
     
     "rs.eyebrow":"Caso de estudio · RedSalud vía 2Brains · 2024–2025",
-    "rs.title":"MiRedSalud: un portal para exámenes, citas médicas y cuidado familiar, con <em>+3.596 % de registros</em> en un año.",
-    "rs.lead":"Como Product Design Consultant en 2Brains, fui parte del equipo que diseñó MiRedSalud desde su primera versión y que después lo rediseñó como producto en vivo: investigación, UX/UI, pruebas de usabilidad y análisis de datos para reunir la información médica de los pacientes en un portal accesible y seguro.",
+    "rs.title":"MiRedSalud: un portal para exámenes, citas médicas y cuidado familiar, con <em>1,6 millones de pacientes</em> registrados.",
+    "rs.lead":"Como Product Design Consultant en 2Brains, fui parte del equipo que diseñó MiRedSalud desde su primera versión y que después lo rediseñó como producto en vivo: investigación, UX/UI, pruebas de usabilidad y análisis de datos para reunir la información médica de los pacientes en un portal accesible y seguro. Los registros crecieron 3.596 % en un año, y cuando dejé el proyecto el portal tenía 1,6 millones de pacientes registrados.",
     "rs.mh0":"Rol",
     "rs.mv0":"Product Design Consultant (2Brains)",
     "rs.mh1":"Cliente",
@@ -3537,6 +3548,9 @@ setLang('en');
   Object.assign(ES,{"tc.bo5": "Roles por división"});
   Object.assign(ES,{"fu.r5": "Project manager de nuestro equipo de tres: facilité las reuniones, agendé y ordené los tiempos, di feedback, delegué tareas y mantuve el trabajo alineado con los objetivos de Futurium."});
   Object.assign(ES,{"fu.cx": "Futurium es la “Casa de los Futuros” de Berlín: un museo, laboratorio y foro sobre el futuro, ubicado en el barrio de gobierno y respaldado por el gobierno federal alemán, las principales organizaciones científicas del país y distintas fundaciones. Es uno de los museos emblemáticos de la ciudad, con entrada gratuita y exposiciones sobre cómo queremos vivir mañana."});
+  Object.assign(ES,{"mc.wsf1": "Workshop de co-diseño con el equipo de Telecomité en Miro: qué es y qué no es la plataforma, qué hace y qué no hace."});
+  Object.assign(ES,{"mc.wsf2": "Mapeo de las secciones que necesita la plataforma, junto al comité oncológico y al equipo de Salud Digital."});
+  Object.assign(ES,{"fu.cxf": "Futurium, Berlín. Foto tomada por nuestro equipo durante el curso."});
   const TITLES = {home:'', work:'Work', 'case-minsal':'Ministry of Health case', 'case-tgr':'National Treasury case', 'case-redsalud':'MiRedSalud case', 'case-futurium':'Futurium case', 'case-conagenda':'ConAgenda case', 'case-cerropoqui':'Cerro Poqui case', approach:'Approach', artefacts:'Artefacts', articles:'Articles', 'articles-futurium':'Futurium research infographic', 'articles-kaleidoscope':'Futures Kaleidoscope publication', 'articles-cerropoqui':'Cerro Poqui publication', about:'About', contact:'Contact'};
   const nodes=[...document.querySelectorAll('[data-i18n]')];
   const EN={}; nodes.forEach(n=>{ if(!(n.dataset.i18n in EN)) EN[n.dataset.i18n]=n.innerHTML });
