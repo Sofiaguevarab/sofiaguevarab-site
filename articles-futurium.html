@@ -1246,11 +1246,15 @@ footer a{color:var(--bg)}
 .bcar-n{margin-left:auto;font:500 13px var(--mono);color:var(--muted)}
 .wsgal{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;margin:22px 0 8px;align-items:start}
 .wsgal .figure{margin-top:0}
-.fu-ctx{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center;margin-top:18px}
-.fu-ctx .figure{margin-top:0}
-.fu-ctx .figure img{aspect-ratio:4/5;object-fit:cover;width:100%;display:block}
+.fu-ctx{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:0;margin-top:26px;background:var(--bg-2);border:1.5px solid var(--ink);border-radius:28px;overflow:hidden}
+.fu-ctx-ph{margin:0;position:relative;min-height:100%}
+.fu-ctx-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.fu-ctx-tx{padding:30px 34px;display:flex;flex-direction:column;gap:14px;justify-content:center}
+.fu-ctx-tx .eyebrow{align-self:flex-start}
+.fu-ctx-tx p:not(.eyebrow){font-size:17px;line-height:1.6;margin:0}
+.fu-ctx-tx small{font-size:13px;color:var(--muted)}
 .kal-night{margin-bottom:46px}
-@media (max-width:760px){.wsgal,.fu-ctx{grid-template-columns:1fr}}
+@media (max-width:760px){.wsgal,.fu-ctx{grid-template-columns:1fr}.fu-ctx-ph{aspect-ratio:4/3}}
 /* ===== mobile QA fixes ===== */
 .w{max-width:100%}
 .tb-facts b{flex:none;min-width:76px}
@@ -1547,7 +1551,7 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
           <span class="metric" data-i18n="w3.metric">Real client · 7-month project</span></div><span class="arrow" aria-hidden="true">→</span></div>
       </a>
       <a class="card reveal" href="case-futurium" data-cat="futures strategy">
-        <div class="media"><img src="assets/img/futurium.webp" alt="The Futures Kaleidoscope: how can we make our future with AI more tangible?" loading="lazy"><span class="year">2025</span>
+        <div class="media"><img src="assets/img/fu-hero-facilitation.webp" alt="Sofía Guevara facilitating the Futures Kaleidoscope at Futurium’s Open Lab Night" loading="lazy" style="object-position:62% 40%"><span class="year">2025–26</span>
           <div class="tags"><span data-i18n="tag.futures">Futures thinking</span><span>Co-design</span><span data-i18n="tag.ws">Workshops</span></div></div>
         <div class="card-body"><div><h3 data-i18n="w4.title">Futurium × SRH: a game to co-create Berlin's future with AI</h3>
           <p class="meta" data-i18n="w4.meta">Strategic &amp; Game Designer · Facilitation, testing, roadmap</p></div><span class="arrow" aria-hidden="true">→</span></div>
@@ -2030,7 +2034,7 @@ section.oi-block,section.oi-credits{padding-left:0;padding-right:0;padding-botto
 <li data-i18n="fu.r4">Team role: “The Strategist &amp; Navigator”, bridging complex problem-solving with clear, functional experiences aligned with partner goals.</li><li data-i18n="fu.r2">Co-designed the game mechanics, materials and formats for different visit lengths.</li><li data-i18n="fu.r3">Facilitated alignment workshops with institutional stakeholders and shaped a strategic roadmap from iterative testing loops.</li></ul></div>
   </section><section class="cs cs-grid" aria-labelledby="fus2">
     <h2 id="fus2"><span>02</span><span data-i18n="fu.st2">Challenge</span></h2>
-    <div class="cs-body reveal"><p class="big" data-i18n="fu.c0">How can we make our future with AI more tangible?</p><div class="fu-ctx"><p data-i18n="fu.cx">Futurium is Berlin’s House of Futures: a museum, lab and forum about the future, located in the government district and backed by the German federal government, the country’s leading science organisations and foundations. It is one of the city’s landmark museums, with free entry and exhibitions on how we want to live tomorrow.</p><figure class="figure"><img src="assets/img/fu-building.webp" alt="The Futurium building in Berlin, seen from the north entrance" loading="lazy"><figcaption data-i18n="fu.cxf">Futurium, Berlin. Photo taken by our team during the course.</figcaption></figure></div><p data-i18n="fu.c1">Futurium positions itself as a neutral space for exploration, not answers. The challenge was to invite visitors of all ages to form their own opinion about AI, and to make that reflection active, social and fun.</p></div>
+    <div class="cs-body reveal"><p class="big" data-i18n="fu.c0">How can we make our future with AI more tangible?</p><p data-i18n="fu.c1">Futurium positions itself as a neutral space for exploration, not answers. The challenge was to invite visitors of all ages to form their own opinion about AI, and to make that reflection active, social and fun.</p><div class="fu-ctx"><figure class="fu-ctx-ph"><img src="assets/img/fu-building.webp" alt="The Futurium building in Berlin, seen from the north entrance" loading="lazy"></figure><div class="fu-ctx-tx"><p class="eyebrow" data-i18n="fu.cxk">About the client</p><p data-i18n="fu.cx">Futurium is Berlin’s House of Futures: a museum, lab and forum about the future, located in the government district and backed by the German federal government, the country’s leading science organisations and foundations. It is one of the city’s landmark museums, with free entry and exhibitions on how we want to live tomorrow.</p><small data-i18n="fu.cxf">Futurium, Berlin. Photo taken by our team during the course.</small></div></div></div>
   </section><section class="cs cs-grid" aria-labelledby="fus3">
     <h2 id="fus3"><span>03</span><span data-i18n="fu.st3">Research</span></h2>
     <div class="cs-body reveal"><p class="big" data-i18n="fu.rb">We reached 150+ people across five decades of ages, layering methods to understand both the museum and how people feel about AI.</p><div class="insights"><span data-i18n="fum.c0">Desk research</span><span data-i18n="fum.c1">Immersion &amp; observation</span><span data-i18n="fum.c2">In-depth interviews</span><span data-i18n="fum.c3">Cultural probes</span><span data-i18n="fum.c4">Surveys</span><span data-i18n="fum.c5">Expert &amp; staff conversations</span></div><div class="findings" style="margin-top:16px"><div class="finding"><span class="k" data-i18n="fu.fk0">Museum</span><h4 data-i18n="fu.fh0">Interaction draws people in</h4><p data-i18n="fu.fp0">Interactive exhibits gathered small groups of 2–4, static ones 1–2. Children looked for anything they could touch; average time per exhibit was 5–15 minutes.</p></div><div class="finding"><span class="k" data-i18n="fu.fk1">Visitors</span><h4 data-i18n="fu.fh1">Opinions, but no space to reflect</h4><p data-i18n="fu.fp1">People wanted to propose solutions and critique the artefacts, but there was little room for active reflection. Few were familiar with museums about the future.</p></div><div class="finding"><span class="k" data-i18n="fu.fk2">AI perceptions</span><h4 data-i18n="fu.fh2">Familiarity lowers fear</h4><p data-i18n="fu.fp2">Adults were more sceptical than younger visitors. Interviewees saw AI as a tool, questioned its trustworthiness and privacy, and worried about creative work.</p></div></div><div class="callout"><b>✦</b><p data-i18n="fu.prin">Design principle: storytelling at the core, within Futurium’s ethos of open exploration: a game, not a lecture.</p></div></div>
@@ -3551,6 +3555,7 @@ setLang('en');
   Object.assign(ES,{"mc.wsf1": "Workshop de co-diseño con el equipo de Telecomité en Miro: qué es y qué no es la plataforma, qué hace y qué no hace."});
   Object.assign(ES,{"mc.wsf2": "Mapeo de las secciones que necesita la plataforma, junto al comité oncológico y al equipo de Salud Digital."});
   Object.assign(ES,{"fu.cxf": "Futurium, Berlín. Foto tomada por nuestro equipo durante el curso."});
+  Object.assign(ES,{"fu.cxk": "Sobre el cliente"});
   const TITLES = {home:'', work:'Work', 'case-minsal':'Ministry of Health case', 'case-tgr':'National Treasury case', 'case-redsalud':'MiRedSalud case', 'case-futurium':'Futurium case', 'case-conagenda':'ConAgenda case', 'case-cerropoqui':'Cerro Poqui case', approach:'Approach', artefacts:'Artefacts', articles:'Articles', 'articles-futurium':'Futurium research infographic', 'articles-kaleidoscope':'Futures Kaleidoscope publication', 'articles-cerropoqui':'Cerro Poqui publication', about:'About', contact:'Contact'};
   const nodes=[...document.querySelectorAll('[data-i18n]')];
   const EN={}; nodes.forEach(n=>{ if(!(n.dataset.i18n in EN)) EN[n.dataset.i18n]=n.innerHTML });
